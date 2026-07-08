@@ -1,0 +1,12 @@
+# URLs dos Anexos a 30 dias da ANSR descobertos via WP REST API
+# em 2026-06-09. Formato: <ano_anexo> = <url>
+#
+# Cobertura: 2020-2024 (5 anos). Anos anteriores (2013-2019) não
+# estão online em observatorioansr.pt e Wayback Machine não tem
+# snapshots utilizáveis. Decisão: focar 2020-2024 (inclui COVID).
+
+2020 = https://observatorioansr.pt/wp-content/uploads/2025/08/Anexo-ao-Relatorio-Anual-de-Sinistralidade-a-30-dias-fiscalizacao-e-contraordenacoes-rodoviarias-2020.xlsx
+2021 = https://observatorioansr.pt/wp-content/uploads/2025/08/Anexo-ao-Relatorio-Anual-de-Sinistralidade-a-30-dias-fiscalizacao-e-contraordenacoes-rodoviarias-2021.xlsx
+2022 = https://observatorioansr.pt/wp-content/uploads/2025/08/Anexo-ao-Relatorio-Anual-de-Sinistralidade-a-30-dias-fiscalizacao-e-contraordenacoes-rodoviarias-2022.xlsx
+2023 = https://observatorioansr.pt/wp-content/uploads/2026/03/Anexo-ao-Relatorio-Anual-de-Sinistralidade-a-30-dias-fiscalizacao-e-contraordenacoes-rodoviarias-2023.xlsx
+2024 = https://observatorioansr.pt/wp-content/uploads/2026/03/Anexo-ao-Relatorio-Anual-de-Sinistralidade-a-30-dias-fiscalizacao-e-contraordenacoes-rodoviarias-2024.xlsx

@@ -1,0 +1,2287 @@
+anexo,ano,secao,dimensao,categoria,indicador,valor
+2020,2020,Sinistralidade,mes,jan,AcV,2779.0
+2020,2020,Sinistralidade,mes,fev,AcV,2551.0
+2020,2020,Sinistralidade,mes,mar,AcV,1759.0
+2020,2020,Sinistralidade,mes,abr,AcV,925.0
+2020,2020,Sinistralidade,mes,mai,AcV,1868.0
+2020,2020,Sinistralidade,mes,jun,AcV,2241.0
+2020,2020,Sinistralidade,mes,jul,AcV,2819.0
+2020,2020,Sinistralidade,mes,ago,AcV,2874.0
+2020,2020,Sinistralidade,mes,set,AcV,2687.0
+2020,2020,Sinistralidade,mes,out,AcV,2559.0
+2020,2020,Sinistralidade,mes,nov,AcV,2255.0
+2020,2020,Sinistralidade,mes,dez,AcV,2408.0
+2020,2020,Sinistralidade,mes,jan,VM,46.0
+2020,2020,Sinistralidade,mes,fev,VM,38.0
+2020,2020,Sinistralidade,mes,mar,VM,33.0
+2020,2020,Sinistralidade,mes,abr,VM,21.0
+2020,2020,Sinistralidade,mes,mai,VM,49.0
+2020,2020,Sinistralidade,mes,jun,VM,51.0
+2020,2020,Sinistralidade,mes,jul,VM,71.0
+2020,2020,Sinistralidade,mes,ago,VM,51.0
+2020,2020,Sinistralidade,mes,set,VM,56.0
+2020,2020,Sinistralidade,mes,out,VM,53.0
+2020,2020,Sinistralidade,mes,nov,VM,30.0
+2020,2020,Sinistralidade,mes,dez,VM,37.0
+2020,2020,Sinistralidade,mes,jan,FG,137.0
+2020,2020,Sinistralidade,mes,fev,FG,184.0
+2020,2020,Sinistralidade,mes,mar,FG,106.0
+2020,2020,Sinistralidade,mes,abr,FG,62.0
+2020,2020,Sinistralidade,mes,mai,FG,159.0
+2020,2020,Sinistralidade,mes,jun,FG,158.0
+2020,2020,Sinistralidade,mes,jul,FG,203.0
+2020,2020,Sinistralidade,mes,ago,FG,220.0
+2020,2020,Sinistralidade,mes,set,FG,174.0
+2020,2020,Sinistralidade,mes,out,FG,164.0
+2020,2020,Sinistralidade,mes,nov,FG,146.0
+2020,2020,Sinistralidade,mes,dez,FG,164.0
+2020,2020,Sinistralidade,mes,jan,FL,3337.0
+2020,2020,Sinistralidade,mes,fev,FL,3057.0
+2020,2020,Sinistralidade,mes,mar,FL,2018.0
+2020,2020,Sinistralidade,mes,abr,FL,1000.0
+2020,2020,Sinistralidade,mes,mai,FL,2056.0
+2020,2020,Sinistralidade,mes,jun,FL,2559.0
+2020,2020,Sinistralidade,mes,jul,FL,3264.0
+2020,2020,Sinistralidade,mes,ago,FL,3418.0
+2020,2020,Sinistralidade,mes,set,FL,3139.0
+2020,2020,Sinistralidade,mes,out,FL,2877.0
+2020,2020,Sinistralidade,mes,nov,FL,2574.0
+2020,2020,Sinistralidade,mes,dez,FL,2759.0
+2020,2020,Sinistralidade,dia_da_semana,Segunda,AcV,3966.0
+2020,2020,Sinistralidade,dia_da_semana,Terça,AcV,3829.0
+2020,2020,Sinistralidade,dia_da_semana,Quarta,AcV,3959.0
+2020,2020,Sinistralidade,dia_da_semana,Quinta,AcV,4095.0
+2020,2020,Sinistralidade,dia_da_semana,Sexta,AcV,4482.0
+2020,2020,Sinistralidade,dia_da_semana,Sábado,AcV,3920.0
+2020,2020,Sinistralidade,dia_da_semana,Domingo,AcV,3474.0
+2020,2020,Sinistralidade,dia_da_semana,Segunda,VM,84.0
+2020,2020,Sinistralidade,dia_da_semana,Terça,VM,67.0
+2020,2020,Sinistralidade,dia_da_semana,Quarta,VM,69.0
+2020,2020,Sinistralidade,dia_da_semana,Quinta,VM,80.0
+2020,2020,Sinistralidade,dia_da_semana,Sexta,VM,85.0
+2020,2020,Sinistralidade,dia_da_semana,Sábado,VM,81.0
+2020,2020,Sinistralidade,dia_da_semana,Domingo,VM,70.0
+2020,2020,Sinistralidade,dia_da_semana,Segunda,FG,240.0
+2020,2020,Sinistralidade,dia_da_semana,Terça,FG,246.0
+2020,2020,Sinistralidade,dia_da_semana,Quarta,FG,247.0
+2020,2020,Sinistralidade,dia_da_semana,Quinta,FG,220.0
+2020,2020,Sinistralidade,dia_da_semana,Sexta,FG,294.0
+2020,2020,Sinistralidade,dia_da_semana,Sábado,FG,326.0
+2020,2020,Sinistralidade,dia_da_semana,Domingo,FG,304.0
+2020,2020,Sinistralidade,dia_da_semana,Segunda,FL,4563.0
+2020,2020,Sinistralidade,dia_da_semana,Terça,FL,4359.0
+2020,2020,Sinistralidade,dia_da_semana,Quarta,FL,4531.0
+2020,2020,Sinistralidade,dia_da_semana,Quinta,FL,4684.0
+2020,2020,Sinistralidade,dia_da_semana,Sexta,FL,5135.0
+2020,2020,Sinistralidade,dia_da_semana,Sábado,FL,4628.0
+2020,2020,Sinistralidade,dia_da_semana,Domingo,FL,4158.0
+2020,2020,Sinistralidade,periodo_horario,[00:00-03:00[,AcV,877.0
+2020,2020,Sinistralidade,periodo_horario,[03:00-06:00[,AcV,470.0
+2020,2020,Sinistralidade,periodo_horario,[06:00-09:00[,AcV,2797.0
+2020,2020,Sinistralidade,periodo_horario,[09:00-12:00[,AcV,4657.0
+2020,2020,Sinistralidade,periodo_horario,[12:00-15:00[,AcV,5049.0
+2020,2020,Sinistralidade,periodo_horario,[15:00-18:00[,AcV,5723.0
+2020,2020,Sinistralidade,periodo_horario,[18:00-21:00[,AcV,5767.0
+2020,2020,Sinistralidade,periodo_horario,[21:00-00:00[,AcV,2385.0
+2020,2020,Sinistralidade,periodo_horario,[00:00-03:00[,VM,33.0
+2020,2020,Sinistralidade,periodo_horario,[03:00-06:00[,VM,22.0
+2020,2020,Sinistralidade,periodo_horario,[06:00-09:00[,VM,56.0
+2020,2020,Sinistralidade,periodo_horario,[09:00-12:00[,VM,77.0
+2020,2020,Sinistralidade,periodo_horario,[12:00-15:00[,VM,76.0
+2020,2020,Sinistralidade,periodo_horario,[15:00-18:00[,VM,96.0
+2020,2020,Sinistralidade,periodo_horario,[18:00-21:00[,VM,105.0
+2020,2020,Sinistralidade,periodo_horario,[21:00-00:00[,VM,71.0
+2020,2020,Sinistralidade,periodo_horario,[00:00-03:00[,FG,84.0
+2020,2020,Sinistralidade,periodo_horario,[03:00-06:00[,FG,51.0
+2020,2020,Sinistralidade,periodo_horario,[06:00-09:00[,FG,158.0
+2020,2020,Sinistralidade,periodo_horario,[09:00-12:00[,FG,222.0
+2020,2020,Sinistralidade,periodo_horario,[12:00-15:00[,FG,259.0
+2020,2020,Sinistralidade,periodo_horario,[15:00-18:00[,FG,417.0
+2020,2020,Sinistralidade,periodo_horario,[18:00-21:00[,FG,442.0
+2020,2020,Sinistralidade,periodo_horario,[21:00-00:00[,FG,244.0
+2020,2020,Sinistralidade,periodo_horario,[00:00-03:00[,FL,1056.0
+2020,2020,Sinistralidade,periodo_horario,[03:00-06:00[,FL,564.0
+2020,2020,Sinistralidade,periodo_horario,[06:00-09:00[,FL,3266.0
+2020,2020,Sinistralidade,periodo_horario,[09:00-12:00[,FL,5306.0
+2020,2020,Sinistralidade,periodo_horario,[12:00-15:00[,FL,5841.0
+2020,2020,Sinistralidade,periodo_horario,[15:00-18:00[,FL,6684.0
+2020,2020,Sinistralidade,periodo_horario,[18:00-21:00[,FL,6580.0
+2020,2020,Sinistralidade,periodo_horario,[21:00-00:00[,FL,2761.0
+2020,2020,Sinistralidade,condicoes_atmosfericas,Bom tempo,AcV,22867.0
+2020,2020,Sinistralidade,condicoes_atmosfericas,Chuva,AcV,4565.0
+2020,2020,Sinistralidade,condicoes_atmosfericas,Nevoeiro,AcV,207.0
+2020,2020,Sinistralidade,condicoes_atmosfericas,Vento,AcV,26.0
+2020,2020,Sinistralidade,condicoes_atmosfericas,Fumo,AcV,2.0
+2020,2020,Sinistralidade,condicoes_atmosfericas,Neve/Granizo,AcV,10.0
+2020,2020,Sinistralidade,condicoes_atmosfericas,Não declarado,AcV,45.0
+2020,2020,Sinistralidade,condicoes_atmosfericas,Bom tempo,VM,455.0
+2020,2020,Sinistralidade,condicoes_atmosfericas,Chuva,VM,70.0
+2020,2020,Sinistralidade,condicoes_atmosfericas,Nevoeiro,VM,8.0
+2020,2020,Sinistralidade,condicoes_atmosfericas,Vento,VM,2.0
+2020,2020,Sinistralidade,condicoes_atmosfericas,Fumo,VM,1.0
+2020,2020,Sinistralidade,condicoes_atmosfericas,Neve/Granizo,VM,0.0
+2020,2020,Sinistralidade,condicoes_atmosfericas,Não declarado,VM,0.0
+2020,2020,Sinistralidade,condicoes_atmosfericas,Bom tempo,FG,1634.0
+2020,2020,Sinistralidade,condicoes_atmosfericas,Chuva,FG,217.0
+2020,2020,Sinistralidade,condicoes_atmosfericas,Nevoeiro,FG,21.0
+2020,2020,Sinistralidade,condicoes_atmosfericas,Vento,FG,1.0
+2020,2020,Sinistralidade,condicoes_atmosfericas,Fumo,FG,1.0
+2020,2020,Sinistralidade,condicoes_atmosfericas,Neve/Granizo,FG,1.0
+2020,2020,Sinistralidade,condicoes_atmosfericas,Não declarado,FG,2.0
+2020,2020,Sinistralidade,condicoes_atmosfericas,Bom tempo,FL,26314.0
+2020,2020,Sinistralidade,condicoes_atmosfericas,Chuva,FL,5392.0
+2020,2020,Sinistralidade,condicoes_atmosfericas,Nevoeiro,FL,256.0
+2020,2020,Sinistralidade,condicoes_atmosfericas,Vento,FL,24.0
+2020,2020,Sinistralidade,condicoes_atmosfericas,Fumo,FL,3.0
+2020,2020,Sinistralidade,condicoes_atmosfericas,Neve/Granizo,FL,12.0
+2020,2020,Sinistralidade,condicoes_atmosfericas,Não declarado,FL,51.0
+2020,2020,Sinistralidade,luminosidade,Dia,AcV,19706.0
+2020,2020,Sinistralidade,luminosidade,noite,AcV,6904.0
+2020,2020,Sinistralidade,luminosidade,aurora/crepusculo,AcV,1110.0
+2020,2020,Sinistralidade,luminosidade,nd,AcV,5.0
+2020,2020,Sinistralidade,luminosidade,Dia,VM,328.0
+2020,2020,Sinistralidade,luminosidade,noite,VM,183.0
+2020,2020,Sinistralidade,luminosidade,aurora/crepusculo,VM,25.0
+2020,2020,Sinistralidade,luminosidade,nd,VM,0.0
+2020,2020,Sinistralidade,luminosidade,Dia,FG,1176.0
+2020,2020,Sinistralidade,luminosidade,noite,FG,609.0
+2020,2020,Sinistralidade,luminosidade,aurora/crepusculo,FG,92.0
+2020,2020,Sinistralidade,luminosidade,nd,FG,0.0
+2020,2020,Sinistralidade,luminosidade,Dia,FL,22737.0
+2020,2020,Sinistralidade,luminosidade,noite,FL,8056.0
+2020,2020,Sinistralidade,luminosidade,aurora/crepusculo,FL,1259.0
+2020,2020,Sinistralidade,luminosidade,nd,FL,6.0
+2020,2020,Sinistralidade,natureza_acidente,atropelamento,AcV,3676.0
+2020,2020,Sinistralidade,natureza_acidente,colisao,AcV,14118.0
+2020,2020,Sinistralidade,natureza_acidente,despiste,AcV,9931.0
+2020,2020,Sinistralidade,natureza_acidente,atropelamento,VM,95.0
+2020,2020,Sinistralidade,natureza_acidente,colisao,VM,210.0
+2020,2020,Sinistralidade,natureza_acidente,despiste,VM,231.0
+2020,2020,Sinistralidade,natureza_acidente,atropelamento,FG,292.0
+2020,2020,Sinistralidade,natureza_acidente,colisao,FG,813.0
+2020,2020,Sinistralidade,natureza_acidente,despiste,FG,772.0
+2020,2020,Sinistralidade,natureza_acidente,atropelamento,FL,3570.0
+2020,2020,Sinistralidade,natureza_acidente,colisao,FL,17827.0
+2020,2020,Sinistralidade,natureza_acidente,despiste,FL,10661.0
+2020,2020,Sinistralidade,localizacao,dentro das localidades,AcV,22151.0
+2020,2020,Sinistralidade,localizacao,fora das localidades,AcV,5574.0
+2020,2020,Sinistralidade,localizacao,dentro das localidades,VM,305.0
+2020,2020,Sinistralidade,localizacao,fora das localidades,VM,231.0
+2020,2020,Sinistralidade,localizacao,dentro das localidades,FG,1221.0
+2020,2020,Sinistralidade,localizacao,fora das localidades,FG,656.0
+2020,2020,Sinistralidade,localizacao,dentro das localidades,FL,25210.0
+2020,2020,Sinistralidade,localizacao,fora das localidades,FL,6848.0
+2020,2020,Sinistralidade,tipo_de_via,AE — Auto-estrada,AcV,1426.0
+2020,2020,Sinistralidade,tipo_de_via,Arruamento,AcV,17751.0
+2020,2020,Sinistralidade,tipo_de_via,EM — Estrada Municipal,AcV,1127.0
+2020,2020,Sinistralidade,tipo_de_via,EN — Estrada Nacional,AcV,5049.0
+2020,2020,Sinistralidade,tipo_de_via,ER — Estrada Regional,AcV,242.0
+2020,2020,Sinistralidade,tipo_de_via,IC — Itinerário Complementar,AcV,652.0
+2020,2020,Sinistralidade,tipo_de_via,IP — Itinerário Principal,AcV,186.0
+2020,2020,Sinistralidade,tipo_de_via,Outras vias,AcV,1292.0
+2020,2020,Sinistralidade,tipo_de_via,AE — Auto-estrada,VM,59.0
+2020,2020,Sinistralidade,tipo_de_via,Arruamento,VM,204.0
+2020,2020,Sinistralidade,tipo_de_via,EM — Estrada Municipal,VM,29.0
+2020,2020,Sinistralidade,tipo_de_via,EN — Estrada Nacional,VM,170.0
+2020,2020,Sinistralidade,tipo_de_via,ER — Estrada Regional,VM,7.0
+2020,2020,Sinistralidade,tipo_de_via,IC — Itinerário Complementar,VM,21.0
+2020,2020,Sinistralidade,tipo_de_via,IP — Itinerário Principal,VM,7.0
+2020,2020,Sinistralidade,tipo_de_via,Outras vias,VM,39.0
+2020,2020,Sinistralidade,tipo_de_via,AE — Auto-estrada,FG,102.0
+2020,2020,Sinistralidade,tipo_de_via,Arruamento,FG,893.0
+2020,2020,Sinistralidade,tipo_de_via,EM — Estrada Municipal,FG,126.0
+2020,2020,Sinistralidade,tipo_de_via,EN — Estrada Nacional,FG,517.0
+2020,2020,Sinistralidade,tipo_de_via,ER — Estrada Regional,FG,17.0
+2020,2020,Sinistralidade,tipo_de_via,IC — Itinerário Complementar,FG,67.0
+2020,2020,Sinistralidade,tipo_de_via,IP — Itinerário Principal,FG,23.0
+2020,2020,Sinistralidade,tipo_de_via,Outras vias,FG,132.0
+2020,2020,Sinistralidade,tipo_de_via,AE — Auto-estrada,FL,1901.0
+2020,2020,Sinistralidade,tipo_de_via,Arruamento,FL,19899.0
+2020,2020,Sinistralidade,tipo_de_via,EM — Estrada Municipal,FL,1272.0
+2020,2020,Sinistralidade,tipo_de_via,EN — Estrada Nacional,FL,6184.0
+2020,2020,Sinistralidade,tipo_de_via,ER — Estrada Regional,FL,283.0
+2020,2020,Sinistralidade,tipo_de_via,IC — Itinerário Complementar,FL,835.0
+2020,2020,Sinistralidade,tipo_de_via,IP — Itinerário Principal,FL,244.0
+2020,2020,Sinistralidade,tipo_de_via,Outras vias,FL,1440.0
+2020,2020,Sinistralidade,distrito,Aveiro,AcV,2126.0
+2020,2020,Sinistralidade,distrito,Beja,AcV,372.0
+2020,2020,Sinistralidade,distrito,Braga,AcV,2463.0
+2020,2020,Sinistralidade,distrito,Bragança,AcV,264.0
+2020,2020,Sinistralidade,distrito,Castelo Branco,AcV,462.0
+2020,2020,Sinistralidade,distrito,Coimbra,AcV,1236.0
+2020,2020,Sinistralidade,distrito,Évora,AcV,328.0
+2020,2020,Sinistralidade,distrito,Faro,AcV,1540.0
+2020,2020,Sinistralidade,distrito,Guarda,AcV,342.0
+2020,2020,Sinistralidade,distrito,Leiria,AcV,1283.0
+2020,2020,Sinistralidade,distrito,Lisboa,AcV,5704.0
+2020,2020,Sinistralidade,distrito,Portalegre,AcV,241.0
+2020,2020,Sinistralidade,distrito,Porto,AcV,4692.0
+2020,2020,Sinistralidade,distrito,Santarém,AcV,1185.0
+2020,2020,Sinistralidade,distrito,Setúbal,AcV,2049.0
+2020,2020,Sinistralidade,distrito,Viana do Castelo,AcV,635.0
+2020,2020,Sinistralidade,distrito,Vila Real,AcV,532.0
+2020,2020,Sinistralidade,distrito,Viseu,AcV,1047.0
+2020,2020,Sinistralidade,distrito,Açores,AcV,501.0
+2020,2020,Sinistralidade,distrito,Madeira,AcV,723.0
+2020,2020,Sinistralidade,distrito,Aveiro,VM,28.0
+2020,2020,Sinistralidade,distrito,Beja,VM,20.0
+2020,2020,Sinistralidade,distrito,Braga,VM,27.0
+2020,2020,Sinistralidade,distrito,Bragança,VM,5.0
+2020,2020,Sinistralidade,distrito,Castelo Branco,VM,17.0
+2020,2020,Sinistralidade,distrito,Coimbra,VM,24.0
+2020,2020,Sinistralidade,distrito,Évora,VM,13.0
+2020,2020,Sinistralidade,distrito,Faro,VM,33.0
+2020,2020,Sinistralidade,distrito,Guarda,VM,15.0
+2020,2020,Sinistralidade,distrito,Leiria,VM,34.0
+2020,2020,Sinistralidade,distrito,Lisboa,VM,79.0
+2020,2020,Sinistralidade,distrito,Portalegre,VM,16.0
+2020,2020,Sinistralidade,distrito,Porto,VM,59.0
+2020,2020,Sinistralidade,distrito,Santarém,VM,44.0
+2020,2020,Sinistralidade,distrito,Setúbal,VM,39.0
+2020,2020,Sinistralidade,distrito,Viana do Castelo,VM,23.0
+2020,2020,Sinistralidade,distrito,Vila Real,VM,11.0
+2020,2020,Sinistralidade,distrito,Viseu,VM,22.0
+2020,2020,Sinistralidade,distrito,Açores,VM,17.0
+2020,2020,Sinistralidade,distrito,Madeira,VM,10.0
+2020,2020,Sinistralidade,distrito,Aveiro,FG,115.0
+2020,2020,Sinistralidade,distrito,Beja,FG,73.0
+2020,2020,Sinistralidade,distrito,Braga,FG,128.0
+2020,2020,Sinistralidade,distrito,Bragança,FG,37.0
+2020,2020,Sinistralidade,distrito,Castelo Branco,FG,80.0
+2020,2020,Sinistralidade,distrito,Coimbra,FG,77.0
+2020,2020,Sinistralidade,distrito,Évora,FG,43.0
+2020,2020,Sinistralidade,distrito,Faro,FG,153.0
+2020,2020,Sinistralidade,distrito,Guarda,FG,43.0
+2020,2020,Sinistralidade,distrito,Leiria,FG,84.0
+2020,2020,Sinistralidade,distrito,Lisboa,FG,236.0
+2020,2020,Sinistralidade,distrito,Portalegre,FG,49.0
+2020,2020,Sinistralidade,distrito,Porto,FG,157.0
+2020,2020,Sinistralidade,distrito,Santarém,FG,147.0
+2020,2020,Sinistralidade,distrito,Setúbal,FG,133.0
+2020,2020,Sinistralidade,distrito,Viana do Castelo,FG,52.0
+2020,2020,Sinistralidade,distrito,Vila Real,FG,42.0
+2020,2020,Sinistralidade,distrito,Viseu,FG,74.0
+2020,2020,Sinistralidade,distrito,Açores,FG,89.0
+2020,2020,Sinistralidade,distrito,Madeira,FG,65.0
+2020,2020,Sinistralidade,distrito,Aveiro,FL,2465.0
+2020,2020,Sinistralidade,distrito,Beja,FL,428.0
+2020,2020,Sinistralidade,distrito,Braga,FL,2915.0
+2020,2020,Sinistralidade,distrito,Bragança,FL,293.0
+2020,2020,Sinistralidade,distrito,Castelo Branco,FL,491.0
+2020,2020,Sinistralidade,distrito,Coimbra,FL,1447.0
+2020,2020,Sinistralidade,distrito,Évora,FL,393.0
+2020,2020,Sinistralidade,distrito,Faro,FL,1676.0
+2020,2020,Sinistralidade,distrito,Guarda,FL,363.0
+2020,2020,Sinistralidade,distrito,Leiria,FL,1482.0
+2020,2020,Sinistralidade,distrito,Lisboa,FL,6529.0
+2020,2020,Sinistralidade,distrito,Portalegre,FL,281.0
+2020,2020,Sinistralidade,distrito,Porto,FL,5557.0
+2020,2020,Sinistralidade,distrito,Santarém,FL,1385.0
+2020,2020,Sinistralidade,distrito,Setúbal,FL,2379.0
+2020,2020,Sinistralidade,distrito,Viana do Castelo,FL,743.0
+2020,2020,Sinistralidade,distrito,Vila Real,FL,650.0
+2020,2020,Sinistralidade,distrito,Viseu,FL,1216.0
+2020,2020,Sinistralidade,distrito,Açores,FL,538.0
+2020,2020,Sinistralidade,distrito,Madeira,FL,827.0
+2020,2020,Vitimas,categoria_utente,Condutor,VM,357.0
+2020,2020,Vitimas,categoria_utente,Passageiro,VM,78.0
+2020,2020,Vitimas,categoria_utente,Peão,VM,101.0
+2020,2020,Vitimas,categoria_utente,Condutor,FG,1275.0
+2020,2020,Vitimas,categoria_utente,Passageiro,FG,311.0
+2020,2020,Vitimas,categoria_utente,Peão,FG,291.0
+2020,2020,Vitimas,categoria_utente,Condutor,FL,21938.0
+2020,2020,Vitimas,categoria_utente,Passageiro,FL,6636.0
+2020,2020,Vitimas,categoria_utente,Peão,FL,3484.0
+2020,2020,Vitimas,categoria_veiculo,Peão,VM,101.0
+2020,2020,Vitimas,categoria_veiculo,Ligeiro,VM,240.0
+2020,2020,Vitimas,categoria_veiculo,Pesado,VM,13.0
+2020,2020,Vitimas,categoria_veiculo,Ciclomotor,VM,26.0
+2020,2020,Vitimas,categoria_veiculo,Motociclo ≤ 125cc,VM,32.0
+2020,2020,Vitimas,categoria_veiculo,Motociclo > 125cc,VM,84.0
+2020,2020,Vitimas,categoria_veiculo,Velocípede,VM,19.0
+2020,2020,Vitimas,categoria_veiculo,Quadriciclo,VM,7.0
+2020,2020,Vitimas,categoria_veiculo,Triciclo,VM,1.0
+2020,2020,Vitimas,categoria_veiculo,Veículo agrícola,VM,13.0
+2020,2020,Vitimas,categoria_veiculo,Outros,VM,0.0
+2020,2020,Vitimas,categoria_veiculo,Peão,FG,291.0
+2020,2020,Vitimas,categoria_veiculo,Ligeiro,FG,822.0
+2020,2020,Vitimas,categoria_veiculo,Pesado,FG,19.0
+2020,2020,Vitimas,categoria_veiculo,Ciclomotor,FG,118.0
+2020,2020,Vitimas,categoria_veiculo,Motociclo ≤ 125cc,FG,159.0
+2020,2020,Vitimas,categoria_veiculo,Motociclo > 125cc,FG,283.0
+2020,2020,Vitimas,categoria_veiculo,Velocípede,FG,120.0
+2020,2020,Vitimas,categoria_veiculo,Quadriciclo,FG,30.0
+2020,2020,Vitimas,categoria_veiculo,Triciclo,FG,4.0
+2020,2020,Vitimas,categoria_veiculo,Veículo agrícola,FG,24.0
+2020,2020,Vitimas,categoria_veiculo,Outros,FG,7.0
+2020,2020,Vitimas,categoria_veiculo,Peão,FL,3484.0
+2020,2020,Vitimas,categoria_veiculo,Ligeiro,FL,17830.0
+2020,2020,Vitimas,categoria_veiculo,Pesado,FL,354.0
+2020,2020,Vitimas,categoria_veiculo,Ciclomotor,FL,1799.0
+2020,2020,Vitimas,categoria_veiculo,Motociclo ≤ 125cc,FL,3639.0
+2020,2020,Vitimas,categoria_veiculo,Motociclo > 125cc,FL,2354.0
+2020,2020,Vitimas,categoria_veiculo,Velocípede,FL,2160.0
+2020,2020,Vitimas,categoria_veiculo,Quadriciclo,FL,255.0
+2020,2020,Vitimas,categoria_veiculo,Triciclo,FL,25.0
+2020,2020,Vitimas,categoria_veiculo,Veículo agrícola,FL,116.0
+2020,2020,Vitimas,categoria_veiculo,Outros,FL,42.0
+2020,2020,Vitimas,sexo,M,VM,437.0
+2020,2020,Vitimas,sexo,F,VM,99.0
+2020,2020,Vitimas,sexo,nd,VM,0.0
+2020,2020,Vitimas,sexo,M,FG,1445.0
+2020,2020,Vitimas,sexo,F,FG,432.0
+2020,2020,Vitimas,sexo,nd,FG,0.0
+2020,2020,Vitimas,sexo,M,FL,19975.0
+2020,2020,Vitimas,sexo,F,FL,12076.0
+2020,2020,Vitimas,sexo,nd,FL,7.0
+2020,2020,Vitimas,grupo_etario,0–14,VM,10.0
+2020,2020,Vitimas,grupo_etario,15–19,VM,23.0
+2020,2020,Vitimas,grupo_etario,20–24,VM,33.0
+2020,2020,Vitimas,grupo_etario,25–29,VM,52.0
+2020,2020,Vitimas,grupo_etario,30–34,VM,36.0
+2020,2020,Vitimas,grupo_etario,35–39,VM,32.0
+2020,2020,Vitimas,grupo_etario,40–44,VM,38.0
+2020,2020,Vitimas,grupo_etario,45–49,VM,46.0
+2020,2020,Vitimas,grupo_etario,50–54,VM,36.0
+2020,2020,Vitimas,grupo_etario,55–59,VM,37.0
+2020,2020,Vitimas,grupo_etario,60–64,VM,47.0
+2020,2020,Vitimas,grupo_etario,65–69,VM,33.0
+2020,2020,Vitimas,grupo_etario,70–74,VM,29.0
+2020,2020,Vitimas,grupo_etario,75+,VM,83.0
+2020,2020,Vitimas,grupo_etario,nd,VM,1.0
+2020,2020,Vitimas,grupo_etario,0–14,FG,69.0
+2020,2020,Vitimas,grupo_etario,15–19,FG,117.0
+2020,2020,Vitimas,grupo_etario,20–24,FG,215.0
+2020,2020,Vitimas,grupo_etario,25–29,FG,190.0
+2020,2020,Vitimas,grupo_etario,30–34,FG,140.0
+2020,2020,Vitimas,grupo_etario,35–39,FG,162.0
+2020,2020,Vitimas,grupo_etario,40–44,FG,155.0
+2020,2020,Vitimas,grupo_etario,45–49,FG,155.0
+2020,2020,Vitimas,grupo_etario,50–54,FG,136.0
+2020,2020,Vitimas,grupo_etario,55–59,FG,117.0
+2020,2020,Vitimas,grupo_etario,60–64,FG,106.0
+2020,2020,Vitimas,grupo_etario,65–69,FG,90.0
+2020,2020,Vitimas,grupo_etario,70–74,FG,76.0
+2020,2020,Vitimas,grupo_etario,75+,FG,149.0
+2020,2020,Vitimas,grupo_etario,nd,FG,0.0
+2020,2020,Vitimas,grupo_etario,0–14,FL,1452.0
+2020,2020,Vitimas,grupo_etario,15–19,FL,2368.0
+2020,2020,Vitimas,grupo_etario,20–24,FL,3716.0
+2020,2020,Vitimas,grupo_etario,25–29,FL,3163.0
+2020,2020,Vitimas,grupo_etario,30–34,FL,2570.0
+2020,2020,Vitimas,grupo_etario,35–39,FL,2434.0
+2020,2020,Vitimas,grupo_etario,40–44,FL,2718.0
+2020,2020,Vitimas,grupo_etario,45–49,FL,2704.0
+2020,2020,Vitimas,grupo_etario,50–54,FL,2269.0
+2020,2020,Vitimas,grupo_etario,55–59,FL,2159.0
+2020,2020,Vitimas,grupo_etario,60–64,FL,1787.0
+2020,2020,Vitimas,grupo_etario,65–69,FL,1421.0
+2020,2020,Vitimas,grupo_etario,70–74,FL,1208.0
+2020,2020,Vitimas,grupo_etario,75+,FL,2083.0
+2020,2020,Vitimas,grupo_etario,nd,FL,6.0
+2021,2021,Sinistralidade,mes,jan,AcV,1698.0
+2021,2021,Sinistralidade,mes,fev,AcV,1184.0
+2021,2021,Sinistralidade,mes,mar,AcV,1844.0
+2021,2021,Sinistralidade,mes,abr,AcV,2229.0
+2021,2021,Sinistralidade,mes,mai,AcV,2782.0
+2021,2021,Sinistralidade,mes,jun,AcV,2863.0
+2021,2021,Sinistralidade,mes,jul,AcV,3032.0
+2021,2021,Sinistralidade,mes,ago,AcV,3185.0
+2021,2021,Sinistralidade,mes,set,AcV,2944.0
+2021,2021,Sinistralidade,mes,out,AcV,3259.0
+2021,2021,Sinistralidade,mes,nov,AcV,2879.0
+2021,2021,Sinistralidade,mes,dez,AcV,2792.0
+2021,2021,Sinistralidade,mes,jan,VM,34.0
+2021,2021,Sinistralidade,mes,fev,VM,17.0
+2021,2021,Sinistralidade,mes,mar,VM,31.0
+2021,2021,Sinistralidade,mes,abr,VM,30.0
+2021,2021,Sinistralidade,mes,mai,VM,55.0
+2021,2021,Sinistralidade,mes,jun,VM,48.0
+2021,2021,Sinistralidade,mes,jul,VM,62.0
+2021,2021,Sinistralidade,mes,ago,VM,68.0
+2021,2021,Sinistralidade,mes,set,VM,60.0
+2021,2021,Sinistralidade,mes,out,VM,57.0
+2021,2021,Sinistralidade,mes,nov,VM,52.0
+2021,2021,Sinistralidade,mes,dez,VM,47.0
+2021,2021,Sinistralidade,mes,jan,FG,103.0
+2021,2021,Sinistralidade,mes,fev,FG,73.0
+2021,2021,Sinistralidade,mes,mar,FG,135.0
+2021,2021,Sinistralidade,mes,abr,FG,159.0
+2021,2021,Sinistralidade,mes,mai,FG,193.0
+2021,2021,Sinistralidade,mes,jun,FG,213.0
+2021,2021,Sinistralidade,mes,jul,FG,213.0
+2021,2021,Sinistralidade,mes,ago,FG,228.0
+2021,2021,Sinistralidade,mes,set,FG,231.0
+2021,2021,Sinistralidade,mes,out,FG,224.0
+2021,2021,Sinistralidade,mes,nov,FG,195.0
+2021,2021,Sinistralidade,mes,dez,FG,194.0
+2021,2021,Sinistralidade,mes,jan,FL,1905.0
+2021,2021,Sinistralidade,mes,fev,FL,1296.0
+2021,2021,Sinistralidade,mes,mar,FL,2086.0
+2021,2021,Sinistralidade,mes,abr,FL,2545.0
+2021,2021,Sinistralidade,mes,mai,FL,3267.0
+2021,2021,Sinistralidade,mes,jun,FL,3344.0
+2021,2021,Sinistralidade,mes,jul,FL,3620.0
+2021,2021,Sinistralidade,mes,ago,FL,3880.0
+2021,2021,Sinistralidade,mes,set,FL,3454.0
+2021,2021,Sinistralidade,mes,out,FL,3797.0
+2021,2021,Sinistralidade,mes,nov,FL,3340.0
+2021,2021,Sinistralidade,mes,dez,FL,3319.0
+2021,2021,Sinistralidade,dia_da_semana,Segunda,AcV,4433.0
+2021,2021,Sinistralidade,dia_da_semana,Terça,AcV,4463.0
+2021,2021,Sinistralidade,dia_da_semana,Quarta,AcV,4484.0
+2021,2021,Sinistralidade,dia_da_semana,Quinta,AcV,4422.0
+2021,2021,Sinistralidade,dia_da_semana,Sexta,AcV,5006.0
+2021,2021,Sinistralidade,dia_da_semana,Sábado,AcV,4113.0
+2021,2021,Sinistralidade,dia_da_semana,Domingo,AcV,3770.0
+2021,2021,Sinistralidade,dia_da_semana,Segunda,VM,69.0
+2021,2021,Sinistralidade,dia_da_semana,Terça,VM,73.0
+2021,2021,Sinistralidade,dia_da_semana,Quarta,VM,74.0
+2021,2021,Sinistralidade,dia_da_semana,Quinta,VM,72.0
+2021,2021,Sinistralidade,dia_da_semana,Sexta,VM,94.0
+2021,2021,Sinistralidade,dia_da_semana,Sábado,VM,89.0
+2021,2021,Sinistralidade,dia_da_semana,Domingo,VM,90.0
+2021,2021,Sinistralidade,dia_da_semana,Segunda,FG,259.0
+2021,2021,Sinistralidade,dia_da_semana,Terça,FG,283.0
+2021,2021,Sinistralidade,dia_da_semana,Quarta,FG,278.0
+2021,2021,Sinistralidade,dia_da_semana,Quinta,FG,279.0
+2021,2021,Sinistralidade,dia_da_semana,Sexta,FG,347.0
+2021,2021,Sinistralidade,dia_da_semana,Sábado,FG,369.0
+2021,2021,Sinistralidade,dia_da_semana,Domingo,FG,346.0
+2021,2021,Sinistralidade,dia_da_semana,Segunda,FL,5123.0
+2021,2021,Sinistralidade,dia_da_semana,Terça,FL,5195.0
+2021,2021,Sinistralidade,dia_da_semana,Quarta,FL,5176.0
+2021,2021,Sinistralidade,dia_da_semana,Quinta,FL,5101.0
+2021,2021,Sinistralidade,dia_da_semana,Sexta,FL,5790.0
+2021,2021,Sinistralidade,dia_da_semana,Sábado,FL,4888.0
+2021,2021,Sinistralidade,dia_da_semana,Domingo,FL,4580.0
+2021,2021,Sinistralidade,periodo_horario,[00:00-03:00[,AcV,1001.0
+2021,2021,Sinistralidade,periodo_horario,[03:00-06:00[,AcV,552.0
+2021,2021,Sinistralidade,periodo_horario,[06:00-09:00[,AcV,3281.0
+2021,2021,Sinistralidade,periodo_horario,[09:00-12:00[,AcV,5112.0
+2021,2021,Sinistralidade,periodo_horario,[12:00-15:00[,AcV,5679.0
+2021,2021,Sinistralidade,periodo_horario,[15:00-18:00[,AcV,6529.0
+2021,2021,Sinistralidade,periodo_horario,[18:00-21:00[,AcV,6087.0
+2021,2021,Sinistralidade,periodo_horario,[21:00-00:00[,AcV,2450.0
+2021,2021,Sinistralidade,periodo_horario,[00:00-03:00[,VM,35.0
+2021,2021,Sinistralidade,periodo_horario,[03:00-06:00[,VM,18.0
+2021,2021,Sinistralidade,periodo_horario,[06:00-09:00[,VM,46.0
+2021,2021,Sinistralidade,periodo_horario,[09:00-12:00[,VM,79.0
+2021,2021,Sinistralidade,periodo_horario,[12:00-15:00[,VM,88.0
+2021,2021,Sinistralidade,periodo_horario,[15:00-18:00[,VM,122.0
+2021,2021,Sinistralidade,periodo_horario,[18:00-21:00[,VM,107.0
+2021,2021,Sinistralidade,periodo_horario,[21:00-00:00[,VM,66.0
+2021,2021,Sinistralidade,periodo_horario,[00:00-03:00[,FG,130.0
+2021,2021,Sinistralidade,periodo_horario,[03:00-06:00[,FG,78.0
+2021,2021,Sinistralidade,periodo_horario,[06:00-09:00[,FG,164.0
+2021,2021,Sinistralidade,periodo_horario,[09:00-12:00[,FG,291.0
+2021,2021,Sinistralidade,periodo_horario,[12:00-15:00[,FG,294.0
+2021,2021,Sinistralidade,periodo_horario,[15:00-18:00[,FG,472.0
+2021,2021,Sinistralidade,periodo_horario,[18:00-21:00[,FG,512.0
+2021,2021,Sinistralidade,periodo_horario,[21:00-00:00[,FG,220.0
+2021,2021,Sinistralidade,periodo_horario,[00:00-03:00[,FL,1222.0
+2021,2021,Sinistralidade,periodo_horario,[03:00-06:00[,FL,639.0
+2021,2021,Sinistralidade,periodo_horario,[06:00-09:00[,FL,3911.0
+2021,2021,Sinistralidade,periodo_horario,[09:00-12:00[,FL,5884.0
+2021,2021,Sinistralidade,periodo_horario,[12:00-15:00[,FL,6553.0
+2021,2021,Sinistralidade,periodo_horario,[15:00-18:00[,FL,7696.0
+2021,2021,Sinistralidade,periodo_horario,[18:00-21:00[,FL,7029.0
+2021,2021,Sinistralidade,periodo_horario,[21:00-00:00[,FL,2919.0
+2021,2021,Sinistralidade,condicoes_atmosfericas,Bom tempo,AcV,26212.0
+2021,2021,Sinistralidade,condicoes_atmosfericas,Chuva,AcV,4201.0
+2021,2021,Sinistralidade,condicoes_atmosfericas,Nevoeiro,AcV,176.0
+2021,2021,Sinistralidade,condicoes_atmosfericas,Vento,AcV,21.0
+2021,2021,Sinistralidade,condicoes_atmosfericas,Fumo,AcV,1.0
+2021,2021,Sinistralidade,condicoes_atmosfericas,Neve/Granizo,AcV,10.0
+2021,2021,Sinistralidade,condicoes_atmosfericas,Não declarado,AcV,48.0
+2021,2021,Sinistralidade,condicoes_atmosfericas,Bom tempo,VM,491.0
+2021,2021,Sinistralidade,condicoes_atmosfericas,Chuva,VM,67.0
+2021,2021,Sinistralidade,condicoes_atmosfericas,Nevoeiro,VM,2.0
+2021,2021,Sinistralidade,condicoes_atmosfericas,Vento,VM,1.0
+2021,2021,Sinistralidade,condicoes_atmosfericas,Fumo,VM,0.0
+2021,2021,Sinistralidade,condicoes_atmosfericas,Neve/Granizo,VM,0.0
+2021,2021,Sinistralidade,condicoes_atmosfericas,Não declarado,VM,0.0
+2021,2021,Sinistralidade,condicoes_atmosfericas,Bom tempo,FG,1921.0
+2021,2021,Sinistralidade,condicoes_atmosfericas,Chuva,FG,221.0
+2021,2021,Sinistralidade,condicoes_atmosfericas,Nevoeiro,FG,15.0
+2021,2021,Sinistralidade,condicoes_atmosfericas,Vento,FG,2.0
+2021,2021,Sinistralidade,condicoes_atmosfericas,Fumo,FG,0.0
+2021,2021,Sinistralidade,condicoes_atmosfericas,Neve/Granizo,FG,0.0
+2021,2021,Sinistralidade,condicoes_atmosfericas,Não declarado,FG,1.0
+2021,2021,Sinistralidade,condicoes_atmosfericas,Bom tempo,FL,30471.0
+2021,2021,Sinistralidade,condicoes_atmosfericas,Chuva,FL,5044.0
+2021,2021,Sinistralidade,condicoes_atmosfericas,Nevoeiro,FL,215.0
+2021,2021,Sinistralidade,condicoes_atmosfericas,Vento,FL,25.0
+2021,2021,Sinistralidade,condicoes_atmosfericas,Fumo,FL,1.0
+2021,2021,Sinistralidade,condicoes_atmosfericas,Neve/Granizo,FL,19.0
+2021,2021,Sinistralidade,condicoes_atmosfericas,Não declarado,FL,52.0
+2021,2021,Sinistralidade,luminosidade,Dia,AcV,22890.0
+2021,2021,Sinistralidade,luminosidade,noite,AcV,6815.0
+2021,2021,Sinistralidade,luminosidade,aurora/crepusculo,AcV,979.0
+2021,2021,Sinistralidade,luminosidade,nd,AcV,7.0
+2021,2021,Sinistralidade,luminosidade,Dia,VM,366.0
+2021,2021,Sinistralidade,luminosidade,noite,VM,173.0
+2021,2021,Sinistralidade,luminosidade,aurora/crepusculo,VM,22.0
+2021,2021,Sinistralidade,luminosidade,nd,VM,0.0
+2021,2021,Sinistralidade,luminosidade,Dia,FG,1428.0
+2021,2021,Sinistralidade,luminosidade,noite,FG,645.0
+2021,2021,Sinistralidade,luminosidade,aurora/crepusculo,FG,88.0
+2021,2021,Sinistralidade,luminosidade,nd,FG,0.0
+2021,2021,Sinistralidade,luminosidade,Dia,FL,26701.0
+2021,2021,Sinistralidade,luminosidade,noite,FL,7961.0
+2021,2021,Sinistralidade,luminosidade,aurora/crepusculo,FL,1184.0
+2021,2021,Sinistralidade,luminosidade,nd,FL,7.0
+2021,2021,Sinistralidade,natureza_acidente,atropelamento,AcV,3905.0
+2021,2021,Sinistralidade,natureza_acidente,colisao,AcV,16193.0
+2021,2021,Sinistralidade,natureza_acidente,despiste,AcV,10593.0
+2021,2021,Sinistralidade,natureza_acidente,atropelamento,VM,96.0
+2021,2021,Sinistralidade,natureza_acidente,colisao,VM,221.0
+2021,2021,Sinistralidade,natureza_acidente,despiste,VM,244.0
+2021,2021,Sinistralidade,natureza_acidente,atropelamento,FG,298.0
+2021,2021,Sinistralidade,natureza_acidente,colisao,FG,952.0
+2021,2021,Sinistralidade,natureza_acidente,despiste,FG,911.0
+2021,2021,Sinistralidade,natureza_acidente,atropelamento,FL,3836.0
+2021,2021,Sinistralidade,natureza_acidente,colisao,FL,20591.0
+2021,2021,Sinistralidade,natureza_acidente,despiste,FL,11426.0
+2021,2021,Sinistralidade,localizacao,dentro das localidades,AcV,24466.0
+2021,2021,Sinistralidade,localizacao,fora das localidades,AcV,6225.0
+2021,2021,Sinistralidade,localizacao,dentro das localidades,VM,332.0
+2021,2021,Sinistralidade,localizacao,fora das localidades,VM,229.0
+2021,2021,Sinistralidade,localizacao,dentro das localidades,FG,1415.0
+2021,2021,Sinistralidade,localizacao,fora das localidades,FG,746.0
+2021,2021,Sinistralidade,localizacao,dentro das localidades,FL,28043.0
+2021,2021,Sinistralidade,localizacao,fora das localidades,FL,7810.0
+2021,2021,Sinistralidade,tipo_de_via,AE — Auto-estrada,AcV,1555.0
+2021,2021,Sinistralidade,tipo_de_via,Arruamento,AcV,19450.0
+2021,2021,Sinistralidade,tipo_de_via,EM — Estrada Municipal,AcV,1132.0
+2021,2021,Sinistralidade,tipo_de_via,EN — Estrada Nacional,AcV,5485.0
+2021,2021,Sinistralidade,tipo_de_via,ER — Estrada Regional,AcV,453.0
+2021,2021,Sinistralidade,tipo_de_via,IC — Itinerário Complementar,AcV,702.0
+2021,2021,Sinistralidade,tipo_de_via,IP — Itinerário Principal,AcV,193.0
+2021,2021,Sinistralidade,tipo_de_via,Outras vias,AcV,1721.0
+2021,2021,Sinistralidade,tipo_de_via,AE — Auto-estrada,VM,44.0
+2021,2021,Sinistralidade,tipo_de_via,Arruamento,VM,210.0
+2021,2021,Sinistralidade,tipo_de_via,EM — Estrada Municipal,VM,43.0
+2021,2021,Sinistralidade,tipo_de_via,EN — Estrada Nacional,VM,173.0
+2021,2021,Sinistralidade,tipo_de_via,ER — Estrada Regional,VM,9.0
+2021,2021,Sinistralidade,tipo_de_via,IC — Itinerário Complementar,VM,28.0
+2021,2021,Sinistralidade,tipo_de_via,IP — Itinerário Principal,VM,9.0
+2021,2021,Sinistralidade,tipo_de_via,Outras vias,VM,45.0
+2021,2021,Sinistralidade,tipo_de_via,AE — Auto-estrada,FG,141.0
+2021,2021,Sinistralidade,tipo_de_via,Arruamento,FG,1000.0
+2021,2021,Sinistralidade,tipo_de_via,EM — Estrada Municipal,FG,138.0
+2021,2021,Sinistralidade,tipo_de_via,EN — Estrada Nacional,FG,585.0
+2021,2021,Sinistralidade,tipo_de_via,ER — Estrada Regional,FG,70.0
+2021,2021,Sinistralidade,tipo_de_via,IC — Itinerário Complementar,FG,65.0
+2021,2021,Sinistralidade,tipo_de_via,IP — Itinerário Principal,FG,13.0
+2021,2021,Sinistralidade,tipo_de_via,Outras vias,FG,149.0
+2021,2021,Sinistralidade,tipo_de_via,AE — Auto-estrada,FL,2093.0
+2021,2021,Sinistralidade,tipo_de_via,Arruamento,FL,21992.0
+2021,2021,Sinistralidade,tipo_de_via,EM — Estrada Municipal,FL,1321.0
+2021,2021,Sinistralidade,tipo_de_via,EN — Estrada Nacional,FL,6770.0
+2021,2021,Sinistralidade,tipo_de_via,ER — Estrada Regional,FL,528.0
+2021,2021,Sinistralidade,tipo_de_via,IC — Itinerário Complementar,FL,927.0
+2021,2021,Sinistralidade,tipo_de_via,IP — Itinerário Principal,FL,272.0
+2021,2021,Sinistralidade,tipo_de_via,Outras vias,FL,1950.0
+2021,2021,Sinistralidade,distrito,Aveiro,AcV,2387.0
+2021,2021,Sinistralidade,distrito,Beja,AcV,393.0
+2021,2021,Sinistralidade,distrito,Braga,AcV,2767.0
+2021,2021,Sinistralidade,distrito,Bragança,AcV,339.0
+2021,2021,Sinistralidade,distrito,Castelo Branco,AcV,468.0
+2021,2021,Sinistralidade,distrito,Coimbra,AcV,1417.0
+2021,2021,Sinistralidade,distrito,Évora,AcV,391.0
+2021,2021,Sinistralidade,distrito,Faro,AcV,1688.0
+2021,2021,Sinistralidade,distrito,Guarda,AcV,357.0
+2021,2021,Sinistralidade,distrito,Leiria,AcV,1448.0
+2021,2021,Sinistralidade,distrito,Lisboa,AcV,6245.0
+2021,2021,Sinistralidade,distrito,Portalegre,AcV,281.0
+2021,2021,Sinistralidade,distrito,Porto,AcV,5119.0
+2021,2021,Sinistralidade,distrito,Santarém,AcV,1319.0
+2021,2021,Sinistralidade,distrito,Setúbal,AcV,2259.0
+2021,2021,Sinistralidade,distrito,Viana do Castelo,AcV,680.0
+2021,2021,Sinistralidade,distrito,Vila Real,AcV,558.0
+2021,2021,Sinistralidade,distrito,Viseu,AcV,1101.0
+2021,2021,Sinistralidade,distrito,Açores,AcV,600.0
+2021,2021,Sinistralidade,distrito,Madeira,AcV,874.0
+2021,2021,Sinistralidade,distrito,Aveiro,VM,43.0
+2021,2021,Sinistralidade,distrito,Beja,VM,19.0
+2021,2021,Sinistralidade,distrito,Braga,VM,45.0
+2021,2021,Sinistralidade,distrito,Bragança,VM,15.0
+2021,2021,Sinistralidade,distrito,Castelo Branco,VM,11.0
+2021,2021,Sinistralidade,distrito,Coimbra,VM,21.0
+2021,2021,Sinistralidade,distrito,Évora,VM,13.0
+2021,2021,Sinistralidade,distrito,Faro,VM,36.0
+2021,2021,Sinistralidade,distrito,Guarda,VM,9.0
+2021,2021,Sinistralidade,distrito,Leiria,VM,41.0
+2021,2021,Sinistralidade,distrito,Lisboa,VM,86.0
+2021,2021,Sinistralidade,distrito,Portalegre,VM,9.0
+2021,2021,Sinistralidade,distrito,Porto,VM,51.0
+2021,2021,Sinistralidade,distrito,Santarém,VM,34.0
+2021,2021,Sinistralidade,distrito,Setúbal,VM,45.0
+2021,2021,Sinistralidade,distrito,Viana do Castelo,VM,23.0
+2021,2021,Sinistralidade,distrito,Vila Real,VM,12.0
+2021,2021,Sinistralidade,distrito,Viseu,VM,19.0
+2021,2021,Sinistralidade,distrito,Açores,VM,17.0
+2021,2021,Sinistralidade,distrito,Madeira,VM,12.0
+2021,2021,Sinistralidade,distrito,Aveiro,FG,147.0
+2021,2021,Sinistralidade,distrito,Beja,FG,78.0
+2021,2021,Sinistralidade,distrito,Braga,FG,173.0
+2021,2021,Sinistralidade,distrito,Bragança,FG,45.0
+2021,2021,Sinistralidade,distrito,Castelo Branco,FG,63.0
+2021,2021,Sinistralidade,distrito,Coimbra,FG,76.0
+2021,2021,Sinistralidade,distrito,Évora,FG,54.0
+2021,2021,Sinistralidade,distrito,Faro,FG,165.0
+2021,2021,Sinistralidade,distrito,Guarda,FG,31.0
+2021,2021,Sinistralidade,distrito,Leiria,FG,125.0
+2021,2021,Sinistralidade,distrito,Lisboa,FG,287.0
+2021,2021,Sinistralidade,distrito,Portalegre,FG,50.0
+2021,2021,Sinistralidade,distrito,Porto,FG,154.0
+2021,2021,Sinistralidade,distrito,Santarém,FG,185.0
+2021,2021,Sinistralidade,distrito,Setúbal,FG,157.0
+2021,2021,Sinistralidade,distrito,Viana do Castelo,FG,69.0
+2021,2021,Sinistralidade,distrito,Vila Real,FG,47.0
+2021,2021,Sinistralidade,distrito,Viseu,FG,81.0
+2021,2021,Sinistralidade,distrito,Açores,FG,94.0
+2021,2021,Sinistralidade,distrito,Madeira,FG,80.0
+2021,2021,Sinistralidade,distrito,Aveiro,FL,2762.0
+2021,2021,Sinistralidade,distrito,Beja,FL,451.0
+2021,2021,Sinistralidade,distrito,Braga,FL,3321.0
+2021,2021,Sinistralidade,distrito,Bragança,FL,363.0
+2021,2021,Sinistralidade,distrito,Castelo Branco,FL,524.0
+2021,2021,Sinistralidade,distrito,Coimbra,FL,1654.0
+2021,2021,Sinistralidade,distrito,Évora,FL,443.0
+2021,2021,Sinistralidade,distrito,Faro,FL,1827.0
+2021,2021,Sinistralidade,distrito,Guarda,FL,400.0
+2021,2021,Sinistralidade,distrito,Leiria,FL,1671.0
+2021,2021,Sinistralidade,distrito,Lisboa,FL,7219.0
+2021,2021,Sinistralidade,distrito,Portalegre,FL,294.0
+2021,2021,Sinistralidade,distrito,Porto,FL,6164.0
+2021,2021,Sinistralidade,distrito,Santarém,FL,1535.0
+2021,2021,Sinistralidade,distrito,Setúbal,FL,2724.0
+2021,2021,Sinistralidade,distrito,Viana do Castelo,FL,799.0
+2021,2021,Sinistralidade,distrito,Vila Real,FL,683.0
+2021,2021,Sinistralidade,distrito,Viseu,FL,1360.0
+2021,2021,Sinistralidade,distrito,Açores,FL,681.0
+2021,2021,Sinistralidade,distrito,Madeira,FL,978.0
+2021,2021,Vitimas,categoria_utente,Condutor,VM,378.0
+2021,2021,Vitimas,categoria_utente,Passageiro,VM,83.0
+2021,2021,Vitimas,categoria_utente,Peão,VM,100.0
+2021,2021,Vitimas,categoria_utente,Condutor,FG,1491.0
+2021,2021,Vitimas,categoria_utente,Passageiro,FG,364.0
+2021,2021,Vitimas,categoria_utente,Peão,FG,306.0
+2021,2021,Vitimas,categoria_utente,Condutor,FL,24419.0
+2021,2021,Vitimas,categoria_utente,Passageiro,FL,7717.0
+2021,2021,Vitimas,categoria_utente,Peão,FL,3717.0
+2021,2021,Vitimas,categoria_veiculo,Peão,VM,100.0
+2021,2021,Vitimas,categoria_veiculo,Ligeiro,VM,245.0
+2021,2021,Vitimas,categoria_veiculo,Pesado,VM,8.0
+2021,2021,Vitimas,categoria_veiculo,Ciclomotor,VM,29.0
+2021,2021,Vitimas,categoria_veiculo,Motociclo ≤ 125cc,VM,28.0
+2021,2021,Vitimas,categoria_veiculo,Motociclo > 125cc,VM,85.0
+2021,2021,Vitimas,categoria_veiculo,Velocípede,VM,34.0
+2021,2021,Vitimas,categoria_veiculo,Quadriciclo,VM,14.0
+2021,2021,Vitimas,categoria_veiculo,Triciclo,VM,0.0
+2021,2021,Vitimas,categoria_veiculo,Veículo agrícola,VM,17.0
+2021,2021,Vitimas,categoria_veiculo,Outros,VM,1.0
+2021,2021,Vitimas,categoria_veiculo,Peão,FG,306.0
+2021,2021,Vitimas,categoria_veiculo,Ligeiro,FG,902.0
+2021,2021,Vitimas,categoria_veiculo,Pesado,FG,29.0
+2021,2021,Vitimas,categoria_veiculo,Ciclomotor,FG,128.0
+2021,2021,Vitimas,categoria_veiculo,Motociclo ≤ 125cc,FG,251.0
+2021,2021,Vitimas,categoria_veiculo,Motociclo > 125cc,FG,339.0
+2021,2021,Vitimas,categoria_veiculo,Velocípede,FG,147.0
+2021,2021,Vitimas,categoria_veiculo,Quadriciclo,FG,29.0
+2021,2021,Vitimas,categoria_veiculo,Triciclo,FG,4.0
+2021,2021,Vitimas,categoria_veiculo,Veículo agrícola,FG,23.0
+2021,2021,Vitimas,categoria_veiculo,Outros,FG,3.0
+2021,2021,Vitimas,categoria_veiculo,Peão,FL,3717.0
+2021,2021,Vitimas,categoria_veiculo,Ligeiro,FL,20108.0
+2021,2021,Vitimas,categoria_veiculo,Pesado,FL,511.0
+2021,2021,Vitimas,categoria_veiculo,Ciclomotor,FL,1860.0
+2021,2021,Vitimas,categoria_veiculo,Motociclo ≤ 125cc,FL,4098.0
+2021,2021,Vitimas,categoria_veiculo,Motociclo > 125cc,FL,2582.0
+2021,2021,Vitimas,categoria_veiculo,Velocípede,FL,2568.0
+2021,2021,Vitimas,categoria_veiculo,Quadriciclo,FL,232.0
+2021,2021,Vitimas,categoria_veiculo,Triciclo,FL,21.0
+2021,2021,Vitimas,categoria_veiculo,Veículo agrícola,FL,108.0
+2021,2021,Vitimas,categoria_veiculo,Outros,FL,48.0
+2021,2021,Vitimas,sexo,M,VM,442.0
+2021,2021,Vitimas,sexo,F,VM,119.0
+2021,2021,Vitimas,sexo,nd,VM,0.0
+2021,2021,Vitimas,sexo,M,FG,1662.0
+2021,2021,Vitimas,sexo,F,FG,499.0
+2021,2021,Vitimas,sexo,nd,FG,0.0
+2021,2021,Vitimas,sexo,M,FL,21967.0
+2021,2021,Vitimas,sexo,F,FL,13881.0
+2021,2021,Vitimas,sexo,nd,FL,5.0
+2021,2021,Vitimas,grupo_etario,0–14,VM,14.0
+2021,2021,Vitimas,grupo_etario,15–19,VM,24.0
+2021,2021,Vitimas,grupo_etario,20–24,VM,36.0
+2021,2021,Vitimas,grupo_etario,25–29,VM,39.0
+2021,2021,Vitimas,grupo_etario,30–34,VM,32.0
+2021,2021,Vitimas,grupo_etario,35–39,VM,42.0
+2021,2021,Vitimas,grupo_etario,40–44,VM,32.0
+2021,2021,Vitimas,grupo_etario,45–49,VM,46.0
+2021,2021,Vitimas,grupo_etario,50–54,VM,42.0
+2021,2021,Vitimas,grupo_etario,55–59,VM,47.0
+2021,2021,Vitimas,grupo_etario,60–64,VM,46.0
+2021,2021,Vitimas,grupo_etario,65–69,VM,27.0
+2021,2021,Vitimas,grupo_etario,70–74,VM,35.0
+2021,2021,Vitimas,grupo_etario,75+,VM,99.0
+2021,2021,Vitimas,grupo_etario,nd,VM,0.0
+2021,2021,Vitimas,grupo_etario,0–14,FG,81.0
+2021,2021,Vitimas,grupo_etario,15–19,FG,151.0
+2021,2021,Vitimas,grupo_etario,20–24,FG,237.0
+2021,2021,Vitimas,grupo_etario,25–29,FG,218.0
+2021,2021,Vitimas,grupo_etario,30–34,FG,201.0
+2021,2021,Vitimas,grupo_etario,35–39,FG,160.0
+2021,2021,Vitimas,grupo_etario,40–44,FG,165.0
+2021,2021,Vitimas,grupo_etario,45–49,FG,179.0
+2021,2021,Vitimas,grupo_etario,50–54,FG,168.0
+2021,2021,Vitimas,grupo_etario,55–59,FG,151.0
+2021,2021,Vitimas,grupo_etario,60–64,FG,116.0
+2021,2021,Vitimas,grupo_etario,65–69,FG,82.0
+2021,2021,Vitimas,grupo_etario,70–74,FG,94.0
+2021,2021,Vitimas,grupo_etario,75+,FG,158.0
+2021,2021,Vitimas,grupo_etario,nd,FG,0.0
+2021,2021,Vitimas,grupo_etario,0–14,FL,1669.0
+2021,2021,Vitimas,grupo_etario,15–19,FL,2554.0
+2021,2021,Vitimas,grupo_etario,20–24,FL,4223.0
+2021,2021,Vitimas,grupo_etario,25–29,FL,3598.0
+2021,2021,Vitimas,grupo_etario,30–34,FL,3045.0
+2021,2021,Vitimas,grupo_etario,35–39,FL,2754.0
+2021,2021,Vitimas,grupo_etario,40–44,FL,2839.0
+2021,2021,Vitimas,grupo_etario,45–49,FL,2906.0
+2021,2021,Vitimas,grupo_etario,50–54,FL,2691.0
+2021,2021,Vitimas,grupo_etario,55–59,FL,2351.0
+2021,2021,Vitimas,grupo_etario,60–64,FL,1975.0
+2021,2021,Vitimas,grupo_etario,65–69,FL,1533.0
+2021,2021,Vitimas,grupo_etario,70–74,FL,1382.0
+2021,2021,Vitimas,grupo_etario,75+,FL,2326.0
+2021,2021,Vitimas,grupo_etario,nd,FL,7.0
+2022,2022,Sinistralidade,mes,jan,AcV,2334.0
+2022,2022,Sinistralidade,mes,fev,AcV,2311.0
+2022,2022,Sinistralidade,mes,mar,AcV,2460.0
+2022,2022,Sinistralidade,mes,abr,AcV,2648.0
+2022,2022,Sinistralidade,mes,mai,AcV,3101.0
+2022,2022,Sinistralidade,mes,jun,AcV,2876.0
+2022,2022,Sinistralidade,mes,jul,AcV,3418.0
+2022,2022,Sinistralidade,mes,ago,AcV,3342.0
+2022,2022,Sinistralidade,mes,set,AcV,3180.0
+2022,2022,Sinistralidade,mes,out,AcV,3035.0
+2022,2022,Sinistralidade,mes,nov,AcV,2888.0
+2022,2022,Sinistralidade,mes,dez,AcV,2683.0
+2022,2022,Sinistralidade,mes,jan,VM,51.0
+2022,2022,Sinistralidade,mes,fev,VM,37.0
+2022,2022,Sinistralidade,mes,mar,VM,42.0
+2022,2022,Sinistralidade,mes,abr,VM,34.0
+2022,2022,Sinistralidade,mes,mai,VM,67.0
+2022,2022,Sinistralidade,mes,jun,VM,49.0
+2022,2022,Sinistralidade,mes,jul,VM,55.0
+2022,2022,Sinistralidade,mes,ago,VM,76.0
+2022,2022,Sinistralidade,mes,set,VM,53.0
+2022,2022,Sinistralidade,mes,out,VM,52.0
+2022,2022,Sinistralidade,mes,nov,VM,45.0
+2022,2022,Sinistralidade,mes,dez,VM,57.0
+2022,2022,Sinistralidade,mes,jan,FG,175.0
+2022,2022,Sinistralidade,mes,fev,FG,152.0
+2022,2022,Sinistralidade,mes,mar,FG,163.0
+2022,2022,Sinistralidade,mes,abr,FG,179.0
+2022,2022,Sinistralidade,mes,mai,FG,244.0
+2022,2022,Sinistralidade,mes,jun,FG,187.0
+2022,2022,Sinistralidade,mes,jul,FG,247.0
+2022,2022,Sinistralidade,mes,ago,FG,253.0
+2022,2022,Sinistralidade,mes,set,FG,216.0
+2022,2022,Sinistralidade,mes,out,FG,177.0
+2022,2022,Sinistralidade,mes,nov,FG,152.0
+2022,2022,Sinistralidade,mes,dez,FG,157.0
+2022,2022,Sinistralidade,mes,jan,FL,2654.0
+2022,2022,Sinistralidade,mes,fev,FL,2656.0
+2022,2022,Sinistralidade,mes,mar,FL,2869.0
+2022,2022,Sinistralidade,mes,abr,FL,3108.0
+2022,2022,Sinistralidade,mes,mai,FL,3614.0
+2022,2022,Sinistralidade,mes,jun,FL,3391.0
+2022,2022,Sinistralidade,mes,jul,FL,4002.0
+2022,2022,Sinistralidade,mes,ago,FL,4092.0
+2022,2022,Sinistralidade,mes,set,FL,3718.0
+2022,2022,Sinistralidade,mes,out,FL,3524.0
+2022,2022,Sinistralidade,mes,nov,FL,3358.0
+2022,2022,Sinistralidade,mes,dez,FL,3128.0
+2022,2022,Sinistralidade,dia_da_semana,Segunda,AcV,4953.0
+2022,2022,Sinistralidade,dia_da_semana,Terça,AcV,4847.0
+2022,2022,Sinistralidade,dia_da_semana,Quarta,AcV,4944.0
+2022,2022,Sinistralidade,dia_da_semana,Quinta,AcV,4906.0
+2022,2022,Sinistralidade,dia_da_semana,Sexta,AcV,5434.0
+2022,2022,Sinistralidade,dia_da_semana,Sábado,AcV,4879.0
+2022,2022,Sinistralidade,dia_da_semana,Domingo,AcV,4313.0
+2022,2022,Sinistralidade,dia_da_semana,Segunda,VM,86.0
+2022,2022,Sinistralidade,dia_da_semana,Terça,VM,68.0
+2022,2022,Sinistralidade,dia_da_semana,Quarta,VM,67.0
+2022,2022,Sinistralidade,dia_da_semana,Quinta,VM,69.0
+2022,2022,Sinistralidade,dia_da_semana,Sexta,VM,105.0
+2022,2022,Sinistralidade,dia_da_semana,Sábado,VM,105.0
+2022,2022,Sinistralidade,dia_da_semana,Domingo,VM,118.0
+2022,2022,Sinistralidade,dia_da_semana,Segunda,FG,258.0
+2022,2022,Sinistralidade,dia_da_semana,Terça,FG,293.0
+2022,2022,Sinistralidade,dia_da_semana,Quarta,FG,290.0
+2022,2022,Sinistralidade,dia_da_semana,Quinta,FG,277.0
+2022,2022,Sinistralidade,dia_da_semana,Sexta,FG,343.0
+2022,2022,Sinistralidade,dia_da_semana,Sábado,FG,424.0
+2022,2022,Sinistralidade,dia_da_semana,Domingo,FG,417.0
+2022,2022,Sinistralidade,dia_da_semana,Segunda,FL,5766.0
+2022,2022,Sinistralidade,dia_da_semana,Terça,FL,5627.0
+2022,2022,Sinistralidade,dia_da_semana,Quarta,FL,5782.0
+2022,2022,Sinistralidade,dia_da_semana,Quinta,FL,5664.0
+2022,2022,Sinistralidade,dia_da_semana,Sexta,FL,6306.0
+2022,2022,Sinistralidade,dia_da_semana,Sábado,FL,5756.0
+2022,2022,Sinistralidade,dia_da_semana,Domingo,FL,5213.0
+2022,2022,Sinistralidade,periodo_horario,[00:00-03:00[,AcV,1232.0
+2022,2022,Sinistralidade,periodo_horario,[03:00-06:00[,AcV,816.0
+2022,2022,Sinistralidade,periodo_horario,[06:00-09:00[,AcV,3755.0
+2022,2022,Sinistralidade,periodo_horario,[09:00-12:00[,AcV,5502.0
+2022,2022,Sinistralidade,periodo_horario,[12:00-15:00[,AcV,6181.0
+2022,2022,Sinistralidade,periodo_horario,[15:00-18:00[,AcV,7159.0
+2022,2022,Sinistralidade,periodo_horario,[18:00-21:00[,AcV,6809.0
+2022,2022,Sinistralidade,periodo_horario,[21:00-00:00[,AcV,2822.0
+2022,2022,Sinistralidade,periodo_horario,[00:00-03:00[,VM,44.0
+2022,2022,Sinistralidade,periodo_horario,[03:00-06:00[,VM,39.0
+2022,2022,Sinistralidade,periodo_horario,[06:00-09:00[,VM,84.0
+2022,2022,Sinistralidade,periodo_horario,[09:00-12:00[,VM,82.0
+2022,2022,Sinistralidade,periodo_horario,[12:00-15:00[,VM,88.0
+2022,2022,Sinistralidade,periodo_horario,[15:00-18:00[,VM,112.0
+2022,2022,Sinistralidade,periodo_horario,[18:00-21:00[,VM,115.0
+2022,2022,Sinistralidade,periodo_horario,[21:00-00:00[,VM,54.0
+2022,2022,Sinistralidade,periodo_horario,[00:00-03:00[,FG,119.0
+2022,2022,Sinistralidade,periodo_horario,[03:00-06:00[,FG,119.0
+2022,2022,Sinistralidade,periodo_horario,[06:00-09:00[,FG,255.0
+2022,2022,Sinistralidade,periodo_horario,[09:00-12:00[,FG,274.0
+2022,2022,Sinistralidade,periodo_horario,[12:00-15:00[,FG,320.0
+2022,2022,Sinistralidade,periodo_horario,[15:00-18:00[,FG,480.0
+2022,2022,Sinistralidade,periodo_horario,[18:00-21:00[,FG,503.0
+2022,2022,Sinistralidade,periodo_horario,[21:00-00:00[,FG,232.0
+2022,2022,Sinistralidade,periodo_horario,[00:00-03:00[,FL,1467.0
+2022,2022,Sinistralidade,periodo_horario,[03:00-06:00[,FL,939.0
+2022,2022,Sinistralidade,periodo_horario,[06:00-09:00[,FL,4401.0
+2022,2022,Sinistralidade,periodo_horario,[09:00-12:00[,FL,6294.0
+2022,2022,Sinistralidade,periodo_horario,[12:00-15:00[,FL,7184.0
+2022,2022,Sinistralidade,periodo_horario,[15:00-18:00[,FL,8498.0
+2022,2022,Sinistralidade,periodo_horario,[18:00-21:00[,FL,8010.0
+2022,2022,Sinistralidade,periodo_horario,[21:00-00:00[,FL,3321.0
+2022,2022,Sinistralidade,luminosidade,Dia,AcV,24881.0
+2022,2022,Sinistralidade,luminosidade,noite,AcV,8223.0
+2022,2022,Sinistralidade,luminosidade,aurora/crepusculo,AcV,1172.0
+2022,2022,Sinistralidade,luminosidade,nd,AcV,0.0
+2022,2022,Sinistralidade,luminosidade,Dia,VM,379.0
+2022,2022,Sinistralidade,luminosidade,noite,VM,199.0
+2022,2022,Sinistralidade,luminosidade,aurora/crepusculo,VM,40.0
+2022,2022,Sinistralidade,luminosidade,nd,VM,0.0
+2022,2022,Sinistralidade,luminosidade,Dia,FG,1453.0
+2022,2022,Sinistralidade,luminosidade,noite,FG,715.0
+2022,2022,Sinistralidade,luminosidade,aurora/crepusculo,FG,134.0
+2022,2022,Sinistralidade,luminosidade,nd,FG,0.0
+2022,2022,Sinistralidade,luminosidade,Dia,FL,29130.0
+2022,2022,Sinistralidade,luminosidade,noite,FL,9581.0
+2022,2022,Sinistralidade,luminosidade,aurora/crepusculo,FL,1403.0
+2022,2022,Sinistralidade,luminosidade,nd,FL,0.0
+2022,2022,Sinistralidade,natureza_acidente,atropelamento,AcV,4682.0
+2022,2022,Sinistralidade,natureza_acidente,colisao,AcV,17722.0
+2022,2022,Sinistralidade,natureza_acidente,despiste,AcV,11872.0
+2022,2022,Sinistralidade,natureza_acidente,atropelamento,VM,105.0
+2022,2022,Sinistralidade,natureza_acidente,colisao,VM,254.0
+2022,2022,Sinistralidade,natureza_acidente,despiste,VM,259.0
+2022,2022,Sinistralidade,natureza_acidente,atropelamento,FG,346.0
+2022,2022,Sinistralidade,natureza_acidente,colisao,FG,996.0
+2022,2022,Sinistralidade,natureza_acidente,despiste,FG,960.0
+2022,2022,Sinistralidade,natureza_acidente,atropelamento,FL,4597.0
+2022,2022,Sinistralidade,natureza_acidente,colisao,FL,22622.0
+2022,2022,Sinistralidade,natureza_acidente,despiste,FL,12895.0
+2022,2022,Sinistralidade,localizacao,dentro das localidades,AcV,26893.0
+2022,2022,Sinistralidade,localizacao,fora das localidades,AcV,7383.0
+2022,2022,Sinistralidade,localizacao,dentro das localidades,VM,333.0
+2022,2022,Sinistralidade,localizacao,fora das localidades,VM,285.0
+2022,2022,Sinistralidade,localizacao,dentro das localidades,FG,1490.0
+2022,2022,Sinistralidade,localizacao,fora das localidades,FG,812.0
+2022,2022,Sinistralidade,localizacao,dentro das localidades,FL,30727.0
+2022,2022,Sinistralidade,localizacao,fora das localidades,FL,9387.0
+2022,2022,Sinistralidade,tipo_de_via,AE — Auto-estrada,AcV,1901.0
+2022,2022,Sinistralidade,tipo_de_via,Arruamento,AcV,21609.0
+2022,2022,Sinistralidade,tipo_de_via,EM — Estrada Municipal,AcV,1250.0
+2022,2022,Sinistralidade,tipo_de_via,EN — Estrada Nacional,AcV,6258.0
+2022,2022,Sinistralidade,tipo_de_via,ER — Estrada Regional,AcV,446.0
+2022,2022,Sinistralidade,tipo_de_via,IC — Itinerário Complementar,AcV,880.0
+2022,2022,Sinistralidade,tipo_de_via,IP — Itinerário Principal,AcV,245.0
+2022,2022,Sinistralidade,tipo_de_via,Outras vias,AcV,1687.0
+2022,2022,Sinistralidade,tipo_de_via,AE — Auto-estrada,VM,57.0
+2022,2022,Sinistralidade,tipo_de_via,Arruamento,VM,231.0
+2022,2022,Sinistralidade,tipo_de_via,EM — Estrada Municipal,VM,46.0
+2022,2022,Sinistralidade,tipo_de_via,EN — Estrada Nacional,VM,180.0
+2022,2022,Sinistralidade,tipo_de_via,ER — Estrada Regional,VM,7.0
+2022,2022,Sinistralidade,tipo_de_via,IC — Itinerário Complementar,VM,40.0
+2022,2022,Sinistralidade,tipo_de_via,IP — Itinerário Principal,VM,14.0
+2022,2022,Sinistralidade,tipo_de_via,Outras vias,VM,43.0
+2022,2022,Sinistralidade,tipo_de_via,AE — Auto-estrada,FG,161.0
+2022,2022,Sinistralidade,tipo_de_via,Arruamento,FG,1086.0
+2022,2022,Sinistralidade,tipo_de_via,EM — Estrada Municipal,FG,138.0
+2022,2022,Sinistralidade,tipo_de_via,EN — Estrada Nacional,FG,620.0
+2022,2022,Sinistralidade,tipo_de_via,ER — Estrada Regional,FG,58.0
+2022,2022,Sinistralidade,tipo_de_via,IC — Itinerário Complementar,FG,81.0
+2022,2022,Sinistralidade,tipo_de_via,IP — Itinerário Principal,FG,23.0
+2022,2022,Sinistralidade,tipo_de_via,Outras vias,FG,135.0
+2022,2022,Sinistralidade,tipo_de_via,AE — Auto-estrada,FL,2674.0
+2022,2022,Sinistralidade,tipo_de_via,Arruamento,FL,24301.0
+2022,2022,Sinistralidade,tipo_de_via,EM — Estrada Municipal,FL,1405.0
+2022,2022,Sinistralidade,tipo_de_via,EN — Estrada Nacional,FL,7785.0
+2022,2022,Sinistralidade,tipo_de_via,ER — Estrada Regional,FL,536.0
+2022,2022,Sinistralidade,tipo_de_via,IC — Itinerário Complementar,FL,1157.0
+2022,2022,Sinistralidade,tipo_de_via,IP — Itinerário Principal,FL,328.0
+2022,2022,Sinistralidade,tipo_de_via,Outras vias,FL,1928.0
+2022,2022,Sinistralidade,distrito,Aveiro,AcV,2646.0
+2022,2022,Sinistralidade,distrito,Beja,AcV,455.0
+2022,2022,Sinistralidade,distrito,Braga,AcV,2995.0
+2022,2022,Sinistralidade,distrito,Bragança,AcV,377.0
+2022,2022,Sinistralidade,distrito,Castelo Branco,AcV,517.0
+2022,2022,Sinistralidade,distrito,Coimbra,AcV,1652.0
+2022,2022,Sinistralidade,distrito,Évora,AcV,441.0
+2022,2022,Sinistralidade,distrito,Faro,AcV,2035.0
+2022,2022,Sinistralidade,distrito,Guarda,AcV,420.0
+2022,2022,Sinistralidade,distrito,Leiria,AcV,1626.0
+2022,2022,Sinistralidade,distrito,Lisboa,AcV,6835.0
+2022,2022,Sinistralidade,distrito,Portalegre,AcV,284.0
+2022,2022,Sinistralidade,distrito,Porto,AcV,5719.0
+2022,2022,Sinistralidade,distrito,Santarém,AcV,1459.0
+2022,2022,Sinistralidade,distrito,Setúbal,AcV,2526.0
+2022,2022,Sinistralidade,distrito,Viana do Castelo,AcV,829.0
+2022,2022,Sinistralidade,distrito,Vila Real,AcV,665.0
+2022,2022,Sinistralidade,distrito,Viseu,AcV,1307.0
+2022,2022,Sinistralidade,distrito,Açores,AcV,613.0
+2022,2022,Sinistralidade,distrito,Madeira,AcV,875.0
+2022,2022,Sinistralidade,distrito,Aveiro,VM,40.0
+2022,2022,Sinistralidade,distrito,Beja,VM,22.0
+2022,2022,Sinistralidade,distrito,Braga,VM,42.0
+2022,2022,Sinistralidade,distrito,Bragança,VM,11.0
+2022,2022,Sinistralidade,distrito,Castelo Branco,VM,14.0
+2022,2022,Sinistralidade,distrito,Coimbra,VM,34.0
+2022,2022,Sinistralidade,distrito,Évora,VM,19.0
+2022,2022,Sinistralidade,distrito,Faro,VM,45.0
+2022,2022,Sinistralidade,distrito,Guarda,VM,12.0
+2022,2022,Sinistralidade,distrito,Leiria,VM,43.0
+2022,2022,Sinistralidade,distrito,Lisboa,VM,75.0
+2022,2022,Sinistralidade,distrito,Portalegre,VM,13.0
+2022,2022,Sinistralidade,distrito,Porto,VM,54.0
+2022,2022,Sinistralidade,distrito,Santarém,VM,37.0
+2022,2022,Sinistralidade,distrito,Setúbal,VM,55.0
+2022,2022,Sinistralidade,distrito,Viana do Castelo,VM,18.0
+2022,2022,Sinistralidade,distrito,Vila Real,VM,22.0
+2022,2022,Sinistralidade,distrito,Viseu,VM,35.0
+2022,2022,Sinistralidade,distrito,Açores,VM,14.0
+2022,2022,Sinistralidade,distrito,Madeira,VM,13.0
+2022,2022,Sinistralidade,distrito,Aveiro,FG,170.0
+2022,2022,Sinistralidade,distrito,Beja,FG,63.0
+2022,2022,Sinistralidade,distrito,Braga,FG,128.0
+2022,2022,Sinistralidade,distrito,Bragança,FG,51.0
+2022,2022,Sinistralidade,distrito,Castelo Branco,FG,42.0
+2022,2022,Sinistralidade,distrito,Coimbra,FG,93.0
+2022,2022,Sinistralidade,distrito,Évora,FG,53.0
+2022,2022,Sinistralidade,distrito,Faro,FG,167.0
+2022,2022,Sinistralidade,distrito,Guarda,FG,55.0
+2022,2022,Sinistralidade,distrito,Leiria,FG,112.0
+2022,2022,Sinistralidade,distrito,Lisboa,FG,282.0
+2022,2022,Sinistralidade,distrito,Portalegre,FG,59.0
+2022,2022,Sinistralidade,distrito,Porto,FG,221.0
+2022,2022,Sinistralidade,distrito,Santarém,FG,221.0
+2022,2022,Sinistralidade,distrito,Setúbal,FG,200.0
+2022,2022,Sinistralidade,distrito,Viana do Castelo,FG,64.0
+2022,2022,Sinistralidade,distrito,Vila Real,FG,56.0
+2022,2022,Sinistralidade,distrito,Viseu,FG,87.0
+2022,2022,Sinistralidade,distrito,Açores,FG,106.0
+2022,2022,Sinistralidade,distrito,Madeira,FG,72.0
+2022,2022,Sinistralidade,distrito,Aveiro,FL,3127.0
+2022,2022,Sinistralidade,distrito,Beja,FL,527.0
+2022,2022,Sinistralidade,distrito,Braga,FL,3618.0
+2022,2022,Sinistralidade,distrito,Bragança,FL,433.0
+2022,2022,Sinistralidade,distrito,Castelo Branco,FL,611.0
+2022,2022,Sinistralidade,distrito,Coimbra,FL,1931.0
+2022,2022,Sinistralidade,distrito,Évora,FL,500.0
+2022,2022,Sinistralidade,distrito,Faro,FL,2289.0
+2022,2022,Sinistralidade,distrito,Guarda,FL,497.0
+2022,2022,Sinistralidade,distrito,Leiria,FL,1908.0
+2022,2022,Sinistralidade,distrito,Lisboa,FL,7936.0
+2022,2022,Sinistralidade,distrito,Portalegre,FL,314.0
+2022,2022,Sinistralidade,distrito,Porto,FL,6726.0
+2022,2022,Sinistralidade,distrito,Santarém,FL,1693.0
+2022,2022,Sinistralidade,distrito,Setúbal,FL,2987.0
+2022,2022,Sinistralidade,distrito,Viana do Castelo,FL,1007.0
+2022,2022,Sinistralidade,distrito,Vila Real,FL,808.0
+2022,2022,Sinistralidade,distrito,Viseu,FL,1534.0
+2022,2022,Sinistralidade,distrito,Açores,FL,683.0
+2022,2022,Sinistralidade,distrito,Madeira,FL,985.0
+2022,2022,Vitimas,categoria_utente,Condutor,VM,404.0
+2022,2022,Vitimas,categoria_utente,Passageiro,VM,107.0
+2022,2022,Vitimas,categoria_utente,Peão,VM,107.0
+2022,2022,Vitimas,categoria_utente,Condutor,FG,1538.0
+2022,2022,Vitimas,categoria_utente,Passageiro,FG,414.0
+2022,2022,Vitimas,categoria_utente,Peão,FG,350.0
+2022,2022,Vitimas,categoria_utente,Condutor,FL,27049.0
+2022,2022,Vitimas,categoria_utente,Passageiro,FL,8573.0
+2022,2022,Vitimas,categoria_utente,Peão,FL,4492.0
+2022,2022,Vitimas,categoria_veiculo,Peão,VM,107.0
+2022,2022,Vitimas,categoria_veiculo,Ligeiro,VM,272.0
+2022,2022,Vitimas,categoria_veiculo,Pesado,VM,16.0
+2022,2022,Vitimas,categoria_veiculo,Ciclomotor,VM,35.0
+2022,2022,Vitimas,categoria_veiculo,Motociclo ≤ 125cc,VM,35.0
+2022,2022,Vitimas,categoria_veiculo,Motociclo > 125cc,VM,105.0
+2022,2022,Vitimas,categoria_veiculo,Velocípede,VM,31.0
+2022,2022,Vitimas,categoria_veiculo,Quadriciclo,VM,4.0
+2022,2022,Vitimas,categoria_veiculo,Triciclo,VM,1.0
+2022,2022,Vitimas,categoria_veiculo,Veículo agrícola,VM,11.0
+2022,2022,Vitimas,categoria_veiculo,Outros,VM,1.0
+2022,2022,Vitimas,categoria_veiculo,Peão,FG,350.0
+2022,2022,Vitimas,categoria_veiculo,Ligeiro,FG,1001.0
+2022,2022,Vitimas,categoria_veiculo,Pesado,FG,29.0
+2022,2022,Vitimas,categoria_veiculo,Ciclomotor,FG,132.0
+2022,2022,Vitimas,categoria_veiculo,Motociclo ≤ 125cc,FG,235.0
+2022,2022,Vitimas,categoria_veiculo,Motociclo > 125cc,FG,344.0
+2022,2022,Vitimas,categoria_veiculo,Velocípede,FG,149.0
+2022,2022,Vitimas,categoria_veiculo,Quadriciclo,FG,33.0
+2022,2022,Vitimas,categoria_veiculo,Triciclo,FG,2.0
+2022,2022,Vitimas,categoria_veiculo,Veículo agrícola,FG,24.0
+2022,2022,Vitimas,categoria_veiculo,Outros,FG,3.0
+2022,2022,Vitimas,categoria_veiculo,Peão,FL,4492.0
+2022,2022,Vitimas,categoria_veiculo,Ligeiro,FL,22330.0
+2022,2022,Vitimas,categoria_veiculo,Pesado,FL,607.0
+2022,2022,Vitimas,categoria_veiculo,Ciclomotor,FL,1781.0
+2022,2022,Vitimas,categoria_veiculo,Motociclo ≤ 125cc,FL,4744.0
+2022,2022,Vitimas,categoria_veiculo,Motociclo > 125cc,FL,2959.0
+2022,2022,Vitimas,categoria_veiculo,Velocípede,FL,2778.0
+2022,2022,Vitimas,categoria_veiculo,Quadriciclo,FL,270.0
+2022,2022,Vitimas,categoria_veiculo,Triciclo,FL,31.0
+2022,2022,Vitimas,categoria_veiculo,Veículo agrícola,FL,91.0
+2022,2022,Vitimas,categoria_veiculo,Outros,FL,31.0
+2022,2022,Vitimas,sexo,M,VM,500.0
+2022,2022,Vitimas,sexo,F,VM,118.0
+2022,2022,Vitimas,sexo,nd,VM,0.0
+2022,2022,Vitimas,sexo,M,FG,1684.0
+2022,2022,Vitimas,sexo,F,FG,618.0
+2022,2022,Vitimas,sexo,nd,FG,0.0
+2022,2022,Vitimas,sexo,M,FL,23907.0
+2022,2022,Vitimas,sexo,F,FL,16206.0
+2022,2022,Vitimas,sexo,nd,FL,1.0
+2022,2022,Vitimas,grupo_etario,0–14,VM,12.0
+2022,2022,Vitimas,grupo_etario,15–19,VM,25.0
+2022,2022,Vitimas,grupo_etario,20–24,VM,48.0
+2022,2022,Vitimas,grupo_etario,25–29,VM,50.0
+2022,2022,Vitimas,grupo_etario,30–34,VM,32.0
+2022,2022,Vitimas,grupo_etario,35–39,VM,39.0
+2022,2022,Vitimas,grupo_etario,40–44,VM,43.0
+2022,2022,Vitimas,grupo_etario,45–49,VM,57.0
+2022,2022,Vitimas,grupo_etario,50–54,VM,43.0
+2022,2022,Vitimas,grupo_etario,55–59,VM,43.0
+2022,2022,Vitimas,grupo_etario,60–64,VM,56.0
+2022,2022,Vitimas,grupo_etario,65–69,VM,37.0
+2022,2022,Vitimas,grupo_etario,70–74,VM,49.0
+2022,2022,Vitimas,grupo_etario,75+,VM,84.0
+2022,2022,Vitimas,grupo_etario,nd,VM,0.0
+2022,2022,Vitimas,grupo_etario,0–14,FG,78.0
+2022,2022,Vitimas,grupo_etario,15–19,FG,138.0
+2022,2022,Vitimas,grupo_etario,20–24,FG,243.0
+2022,2022,Vitimas,grupo_etario,25–29,FG,212.0
+2022,2022,Vitimas,grupo_etario,30–34,FG,190.0
+2022,2022,Vitimas,grupo_etario,35–39,FG,160.0
+2022,2022,Vitimas,grupo_etario,40–44,FG,192.0
+2022,2022,Vitimas,grupo_etario,45–49,FG,210.0
+2022,2022,Vitimas,grupo_etario,50–54,FG,187.0
+2022,2022,Vitimas,grupo_etario,55–59,FG,142.0
+2022,2022,Vitimas,grupo_etario,60–64,FG,141.0
+2022,2022,Vitimas,grupo_etario,65–69,FG,121.0
+2022,2022,Vitimas,grupo_etario,70–74,FG,107.0
+2022,2022,Vitimas,grupo_etario,75+,FG,181.0
+2022,2022,Vitimas,grupo_etario,nd,FG,0.0
+2022,2022,Vitimas,grupo_etario,0–14,FL,1984.0
+2022,2022,Vitimas,grupo_etario,15–19,FL,2893.0
+2022,2022,Vitimas,grupo_etario,20–24,FL,4508.0
+2022,2022,Vitimas,grupo_etario,25–29,FL,3924.0
+2022,2022,Vitimas,grupo_etario,30–34,FL,3288.0
+2022,2022,Vitimas,grupo_etario,35–39,FL,2976.0
+2022,2022,Vitimas,grupo_etario,40–44,FL,3122.0
+2022,2022,Vitimas,grupo_etario,45–49,FL,3306.0
+2022,2022,Vitimas,grupo_etario,50–54,FL,2969.0
+2022,2022,Vitimas,grupo_etario,55–59,FL,2691.0
+2022,2022,Vitimas,grupo_etario,60–64,FL,2225.0
+2022,2022,Vitimas,grupo_etario,65–69,FL,1878.0
+2022,2022,Vitimas,grupo_etario,70–74,FL,1584.0
+2022,2022,Vitimas,grupo_etario,75+,FL,2761.0
+2022,2022,Vitimas,grupo_etario,nd,FL,5.0
+2023,2023,Sinistralidade,mes,jan,AcV,2780.0
+2023,2023,Sinistralidade,mes,fev,AcV,2423.0
+2023,2023,Sinistralidade,mes,mar,AcV,2800.0
+2023,2023,Sinistralidade,mes,abr,AcV,2960.0
+2023,2023,Sinistralidade,mes,mai,AcV,3157.0
+2023,2023,Sinistralidade,mes,jun,AcV,3193.0
+2023,2023,Sinistralidade,mes,jul,AcV,3525.0
+2023,2023,Sinistralidade,mes,ago,AcV,3544.0
+2023,2023,Sinistralidade,mes,set,AcV,3229.0
+2023,2023,Sinistralidade,mes,out,AcV,3140.0
+2023,2023,Sinistralidade,mes,nov,AcV,2974.0
+2023,2023,Sinistralidade,mes,dez,AcV,2870.0
+2023,2023,Sinistralidade,mes,jan,VM,57.0
+2023,2023,Sinistralidade,mes,fev,VM,46.0
+2023,2023,Sinistralidade,mes,mar,VM,43.0
+2023,2023,Sinistralidade,mes,abr,VM,67.0
+2023,2023,Sinistralidade,mes,mai,VM,42.0
+2023,2023,Sinistralidade,mes,jun,VM,54.0
+2023,2023,Sinistralidade,mes,jul,VM,66.0
+2023,2023,Sinistralidade,mes,ago,VM,64.0
+2023,2023,Sinistralidade,mes,set,VM,67.0
+2023,2023,Sinistralidade,mes,out,VM,55.0
+2023,2023,Sinistralidade,mes,nov,VM,29.0
+2023,2023,Sinistralidade,mes,dez,VM,52.0
+2023,2023,Sinistralidade,mes,jan,FG,177.0
+2023,2023,Sinistralidade,mes,fev,FG,161.0
+2023,2023,Sinistralidade,mes,mar,FG,174.0
+2023,2023,Sinistralidade,mes,abr,FG,222.0
+2023,2023,Sinistralidade,mes,mai,FG,198.0
+2023,2023,Sinistralidade,mes,jun,FG,245.0
+2023,2023,Sinistralidade,mes,jul,FG,274.0
+2023,2023,Sinistralidade,mes,ago,FG,285.0
+2023,2023,Sinistralidade,mes,set,FG,210.0
+2023,2023,Sinistralidade,mes,out,FG,187.0
+2023,2023,Sinistralidade,mes,nov,FG,173.0
+2023,2023,Sinistralidade,mes,dez,FG,194.0
+2023,2023,Sinistralidade,mes,jan,FL,3252.0
+2023,2023,Sinistralidade,mes,fev,FL,2795.0
+2023,2023,Sinistralidade,mes,mar,FL,3248.0
+2023,2023,Sinistralidade,mes,abr,FL,3492.0
+2023,2023,Sinistralidade,mes,mai,FL,3623.0
+2023,2023,Sinistralidade,mes,jun,FL,3686.0
+2023,2023,Sinistralidade,mes,jul,FL,4226.0
+2023,2023,Sinistralidade,mes,ago,FL,4247.0
+2023,2023,Sinistralidade,mes,set,FL,3811.0
+2023,2023,Sinistralidade,mes,out,FL,3638.0
+2023,2023,Sinistralidade,mes,nov,FL,3487.0
+2023,2023,Sinistralidade,mes,dez,FL,3368.0
+2023,2023,Sinistralidade,dia_da_semana,Segunda,AcV,5315.0
+2023,2023,Sinistralidade,dia_da_semana,Terça,AcV,5138.0
+2023,2023,Sinistralidade,dia_da_semana,Quarta,AcV,5235.0
+2023,2023,Sinistralidade,dia_da_semana,Quinta,AcV,5229.0
+2023,2023,Sinistralidade,dia_da_semana,Sexta,AcV,5814.0
+2023,2023,Sinistralidade,dia_da_semana,Sábado,AcV,5173.0
+2023,2023,Sinistralidade,dia_da_semana,Domingo,AcV,4691.0
+2023,2023,Sinistralidade,dia_da_semana,Segunda,VM,83.0
+2023,2023,Sinistralidade,dia_da_semana,Terça,VM,66.0
+2023,2023,Sinistralidade,dia_da_semana,Quarta,VM,62.0
+2023,2023,Sinistralidade,dia_da_semana,Quinta,VM,87.0
+2023,2023,Sinistralidade,dia_da_semana,Sexta,VM,91.0
+2023,2023,Sinistralidade,dia_da_semana,Sábado,VM,131.0
+2023,2023,Sinistralidade,dia_da_semana,Domingo,VM,122.0
+2023,2023,Sinistralidade,dia_da_semana,Segunda,FG,325.0
+2023,2023,Sinistralidade,dia_da_semana,Terça,FG,302.0
+2023,2023,Sinistralidade,dia_da_semana,Quarta,FG,320.0
+2023,2023,Sinistralidade,dia_da_semana,Quinta,FG,295.0
+2023,2023,Sinistralidade,dia_da_semana,Sexta,FG,335.0
+2023,2023,Sinistralidade,dia_da_semana,Sábado,FG,481.0
+2023,2023,Sinistralidade,dia_da_semana,Domingo,FG,442.0
+2023,2023,Sinistralidade,dia_da_semana,Segunda,FL,6116.0
+2023,2023,Sinistralidade,dia_da_semana,Terça,FL,5969.0
+2023,2023,Sinistralidade,dia_da_semana,Quarta,FL,6065.0
+2023,2023,Sinistralidade,dia_da_semana,Quinta,FL,6154.0
+2023,2023,Sinistralidade,dia_da_semana,Sexta,FL,6796.0
+2023,2023,Sinistralidade,dia_da_semana,Sábado,FL,6159.0
+2023,2023,Sinistralidade,dia_da_semana,Domingo,FL,5614.0
+2023,2023,Sinistralidade,periodo_horario,[00:00-03:00[,AcV,1274.0
+2023,2023,Sinistralidade,periodo_horario,[03:00-06:00[,AcV,791.0
+2023,2023,Sinistralidade,periodo_horario,[06:00-09:00[,AcV,4043.0
+2023,2023,Sinistralidade,periodo_horario,[09:00-12:00[,AcV,6014.0
+2023,2023,Sinistralidade,periodo_horario,[12:00-15:00[,AcV,6560.0
+2023,2023,Sinistralidade,periodo_horario,[15:00-18:00[,AcV,7989.0
+2023,2023,Sinistralidade,periodo_horario,[18:00-21:00[,AcV,7198.0
+2023,2023,Sinistralidade,periodo_horario,[21:00-00:00[,AcV,2726.0
+2023,2023,Sinistralidade,periodo_horario,[00:00-03:00[,VM,44.0
+2023,2023,Sinistralidade,periodo_horario,[03:00-06:00[,VM,39.0
+2023,2023,Sinistralidade,periodo_horario,[06:00-09:00[,VM,69.0
+2023,2023,Sinistralidade,periodo_horario,[09:00-12:00[,VM,83.0
+2023,2023,Sinistralidade,periodo_horario,[12:00-15:00[,VM,97.0
+2023,2023,Sinistralidade,periodo_horario,[15:00-18:00[,VM,104.0
+2023,2023,Sinistralidade,periodo_horario,[18:00-21:00[,VM,149.0
+2023,2023,Sinistralidade,periodo_horario,[21:00-00:00[,VM,57.0
+2023,2023,Sinistralidade,periodo_horario,[00:00-03:00[,FG,145.0
+2023,2023,Sinistralidade,periodo_horario,[03:00-06:00[,FG,107.0
+2023,2023,Sinistralidade,periodo_horario,[06:00-09:00[,FG,242.0
+2023,2023,Sinistralidade,periodo_horario,[09:00-12:00[,FG,292.0
+2023,2023,Sinistralidade,periodo_horario,[12:00-15:00[,FG,411.0
+2023,2023,Sinistralidade,periodo_horario,[15:00-18:00[,FG,560.0
+2023,2023,Sinistralidade,periodo_horario,[18:00-21:00[,FG,518.0
+2023,2023,Sinistralidade,periodo_horario,[21:00-00:00[,FG,225.0
+2023,2023,Sinistralidade,periodo_horario,[00:00-03:00[,FL,1525.0
+2023,2023,Sinistralidade,periodo_horario,[03:00-06:00[,FL,915.0
+2023,2023,Sinistralidade,periodo_horario,[06:00-09:00[,FL,4681.0
+2023,2023,Sinistralidade,periodo_horario,[09:00-12:00[,FL,6961.0
+2023,2023,Sinistralidade,periodo_horario,[12:00-15:00[,FL,7692.0
+2023,2023,Sinistralidade,periodo_horario,[15:00-18:00[,FL,9567.0
+2023,2023,Sinistralidade,periodo_horario,[18:00-21:00[,FL,8314.0
+2023,2023,Sinistralidade,periodo_horario,[21:00-00:00[,FL,3218.0
+2023,2022,Sinistralidade,condicoes_atmosfericas,Bom tempo,AcV,28438.0
+2023,2022,Sinistralidade,condicoes_atmosfericas,Chuva,AcV,5587.0
+2023,2022,Sinistralidade,condicoes_atmosfericas,Nevoeiro,AcV,164.0
+2023,2022,Sinistralidade,condicoes_atmosfericas,Vento,AcV,33.0
+2023,2022,Sinistralidade,condicoes_atmosfericas,Fumo,AcV,4.0
+2023,2022,Sinistralidade,condicoes_atmosfericas,Neve/Granizo,AcV,4.0
+2023,2022,Sinistralidade,condicoes_atmosfericas,Não declarado,AcV,41.0
+2023,2023,Sinistralidade,condicoes_atmosfericas,Bom tempo,AcV,30949.0
+2023,2023,Sinistralidade,condicoes_atmosfericas,Chuva,AcV,5320.0
+2023,2023,Sinistralidade,condicoes_atmosfericas,Nevoeiro,AcV,215.0
+2023,2023,Sinistralidade,condicoes_atmosfericas,Vento,AcV,38.0
+2023,2023,Sinistralidade,condicoes_atmosfericas,Fumo,AcV,2.0
+2023,2023,Sinistralidade,condicoes_atmosfericas,Neve/Granizo,AcV,11.0
+2023,2023,Sinistralidade,condicoes_atmosfericas,Não declarado,AcV,40.0
+2023,2022,Sinistralidade,condicoes_atmosfericas,Bom tempo,VM,539.0
+2023,2022,Sinistralidade,condicoes_atmosfericas,Chuva,VM,69.0
+2023,2022,Sinistralidade,condicoes_atmosfericas,Nevoeiro,VM,6.0
+2023,2022,Sinistralidade,condicoes_atmosfericas,Vento,VM,0.0
+2023,2022,Sinistralidade,condicoes_atmosfericas,Fumo,VM,2.0
+2023,2022,Sinistralidade,condicoes_atmosfericas,Neve/Granizo,VM,0.0
+2023,2022,Sinistralidade,condicoes_atmosfericas,Não declarado,VM,1.0
+2023,2023,Sinistralidade,condicoes_atmosfericas,Bom tempo,VM,573.0
+2023,2023,Sinistralidade,condicoes_atmosfericas,Chuva,VM,60.0
+2023,2023,Sinistralidade,condicoes_atmosfericas,Nevoeiro,VM,6.0
+2023,2023,Sinistralidade,condicoes_atmosfericas,Vento,VM,2.0
+2023,2023,Sinistralidade,condicoes_atmosfericas,Fumo,VM,0.0
+2023,2023,Sinistralidade,condicoes_atmosfericas,Neve/Granizo,VM,0.0
+2023,2023,Sinistralidade,condicoes_atmosfericas,Não declarado,VM,0.0
+2023,2022,Sinistralidade,condicoes_atmosfericas,Bom tempo,FG,2004.0
+2023,2022,Sinistralidade,condicoes_atmosfericas,Chuva,FG,278.0
+2023,2022,Sinistralidade,condicoes_atmosfericas,Nevoeiro,FG,17.0
+2023,2022,Sinistralidade,condicoes_atmosfericas,Vento,FG,2.0
+2023,2022,Sinistralidade,condicoes_atmosfericas,Fumo,FG,0.0
+2023,2022,Sinistralidade,condicoes_atmosfericas,Neve/Granizo,FG,0.0
+2023,2022,Sinistralidade,condicoes_atmosfericas,Não declarado,FG,1.0
+2023,2023,Sinistralidade,condicoes_atmosfericas,Bom tempo,FG,2221.0
+2023,2023,Sinistralidade,condicoes_atmosfericas,Chuva,FG,249.0
+2023,2023,Sinistralidade,condicoes_atmosfericas,Nevoeiro,FG,25.0
+2023,2023,Sinistralidade,condicoes_atmosfericas,Vento,FG,2.0
+2023,2023,Sinistralidade,condicoes_atmosfericas,Fumo,FG,0.0
+2023,2023,Sinistralidade,condicoes_atmosfericas,Neve/Granizo,FG,1.0
+2023,2023,Sinistralidade,condicoes_atmosfericas,Não declarado,FG,0.0
+2023,2022,Sinistralidade,condicoes_atmosfericas,Bom tempo,FL,33199.0
+2023,2022,Sinistralidade,condicoes_atmosfericas,Chuva,FL,6610.0
+2023,2022,Sinistralidade,condicoes_atmosfericas,Nevoeiro,FL,206.0
+2023,2022,Sinistralidade,condicoes_atmosfericas,Vento,FL,36.0
+2023,2022,Sinistralidade,condicoes_atmosfericas,Fumo,FL,6.0
+2023,2022,Sinistralidade,condicoes_atmosfericas,Neve/Granizo,FL,8.0
+2023,2022,Sinistralidade,condicoes_atmosfericas,Não declarado,FL,43.0
+2023,2023,Sinistralidade,condicoes_atmosfericas,Bom tempo,FL,35960.0
+2023,2023,Sinistralidade,condicoes_atmosfericas,Chuva,FL,6489.0
+2023,2023,Sinistralidade,condicoes_atmosfericas,Nevoeiro,FL,296.0
+2023,2023,Sinistralidade,condicoes_atmosfericas,Vento,FL,44.0
+2023,2023,Sinistralidade,condicoes_atmosfericas,Fumo,FL,2.0
+2023,2023,Sinistralidade,condicoes_atmosfericas,Neve/Granizo,FL,14.0
+2023,2023,Sinistralidade,condicoes_atmosfericas,Não declarado,FL,45.0
+2023,2023,Sinistralidade,luminosidade,Dia,AcV,26915.0
+2023,2023,Sinistralidade,luminosidade,noite,AcV,8334.0
+2023,2023,Sinistralidade,luminosidade,aurora/crepusculo,AcV,1345.0
+2023,2023,Sinistralidade,luminosidade,nd,AcV,1.0
+2023,2023,Sinistralidade,luminosidade,Dia,VM,391.0
+2023,2023,Sinistralidade,luminosidade,noite,VM,219.0
+2023,2023,Sinistralidade,luminosidade,aurora/crepusculo,VM,32.0
+2023,2023,Sinistralidade,luminosidade,nd,VM,0.0
+2023,2023,Sinistralidade,luminosidade,Dia,FG,1686.0
+2023,2023,Sinistralidade,luminosidade,noite,FG,715.0
+2023,2023,Sinistralidade,luminosidade,aurora/crepusculo,FG,99.0
+2023,2023,Sinistralidade,luminosidade,nd,FG,0.0
+2023,2023,Sinistralidade,luminosidade,Dia,FL,31560.0
+2023,2023,Sinistralidade,luminosidade,noite,FL,9742.0
+2023,2023,Sinistralidade,luminosidade,aurora/crepusculo,FL,1570.0
+2023,2023,Sinistralidade,luminosidade,nd,FL,1.0
+2023,2023,Sinistralidade,natureza_acidente,atropelamento,AcV,4873.0
+2023,2023,Sinistralidade,natureza_acidente,colisao,AcV,19238.0
+2023,2023,Sinistralidade,natureza_acidente,despiste,AcV,12484.0
+2023,2023,Sinistralidade,natureza_acidente,atropelamento,VM,106.0
+2023,2023,Sinistralidade,natureza_acidente,colisao,VM,260.0
+2023,2023,Sinistralidade,natureza_acidente,despiste,VM,276.0
+2023,2023,Sinistralidade,natureza_acidente,atropelamento,FG,346.0
+2023,2023,Sinistralidade,natureza_acidente,colisao,FG,1152.0
+2023,2023,Sinistralidade,natureza_acidente,despiste,FG,1002.0
+2023,2023,Sinistralidade,natureza_acidente,atropelamento,FL,4787.0
+2023,2023,Sinistralidade,natureza_acidente,colisao,FL,24565.0
+2023,2023,Sinistralidade,natureza_acidente,despiste,FL,13521.0
+2023,2023,Sinistralidade,localizacao,dentro das localidades,AcV,28983.0
+2023,2023,Sinistralidade,localizacao,fora das localidades,AcV,7612.0
+2023,2023,Sinistralidade,localizacao,dentro das localidades,VM,350.0
+2023,2023,Sinistralidade,localizacao,fora das localidades,VM,292.0
+2023,2023,Sinistralidade,localizacao,dentro das localidades,FG,1682.0
+2023,2023,Sinistralidade,localizacao,fora das localidades,FG,818.0
+2023,2023,Sinistralidade,localizacao,dentro das localidades,FL,33107.0
+2023,2023,Sinistralidade,localizacao,fora das localidades,FL,9766.0
+2023,2023,Sinistralidade,tipo_de_via,AE — Auto-estrada,AcV,2010.0
+2023,2023,Sinistralidade,tipo_de_via,Arruamento,AcV,22986.0
+2023,2023,Sinistralidade,tipo_de_via,EM — Estrada Municipal,AcV,1264.0
+2023,2023,Sinistralidade,tipo_de_via,EN — Estrada Nacional,AcV,6965.0
+2023,2023,Sinistralidade,tipo_de_via,ER — Estrada Regional,AcV,509.0
+2023,2023,Sinistralidade,tipo_de_via,IC — Itinerário Complementar,AcV,829.0
+2023,2023,Sinistralidade,tipo_de_via,IP — Itinerário Principal,AcV,218.0
+2023,2023,Sinistralidade,tipo_de_via,Outras vias,AcV,1814.0
+2023,2023,Sinistralidade,tipo_de_via,AE — Auto-estrada,VM,49.0
+2023,2023,Sinistralidade,tipo_de_via,Arruamento,VM,221.0
+2023,2023,Sinistralidade,tipo_de_via,EM — Estrada Municipal,VM,31.0
+2023,2023,Sinistralidade,tipo_de_via,EN — Estrada Nacional,VM,199.0
+2023,2023,Sinistralidade,tipo_de_via,ER — Estrada Regional,VM,22.0
+2023,2023,Sinistralidade,tipo_de_via,IC — Itinerário Complementar,VM,41.0
+2023,2023,Sinistralidade,tipo_de_via,IP — Itinerário Principal,VM,17.0
+2023,2023,Sinistralidade,tipo_de_via,Outras vias,VM,62.0
+2023,2023,Sinistralidade,tipo_de_via,AE — Auto-estrada,FG,150.0
+2023,2023,Sinistralidade,tipo_de_via,Arruamento,FG,1158.0
+2023,2023,Sinistralidade,tipo_de_via,EM — Estrada Municipal,FG,135.0
+2023,2023,Sinistralidade,tipo_de_via,EN — Estrada Nacional,FG,716.0
+2023,2023,Sinistralidade,tipo_de_via,ER — Estrada Regional,FG,72.0
+2023,2023,Sinistralidade,tipo_de_via,IC — Itinerário Complementar,FG,67.0
+2023,2023,Sinistralidade,tipo_de_via,IP — Itinerário Principal,FG,26.0
+2023,2023,Sinistralidade,tipo_de_via,Outras vias,FG,176.0
+2023,2023,Sinistralidade,tipo_de_via,AE — Auto-estrada,FL,2836.0
+2023,2023,Sinistralidade,tipo_de_via,Arruamento,FL,25828.0
+2023,2023,Sinistralidade,tipo_de_via,EM — Estrada Municipal,FL,1481.0
+2023,2023,Sinistralidade,tipo_de_via,EN — Estrada Nacional,FL,8668.0
+2023,2023,Sinistralidade,tipo_de_via,ER — Estrada Regional,FL,613.0
+2023,2023,Sinistralidade,tipo_de_via,IC — Itinerário Complementar,FL,1101.0
+2023,2023,Sinistralidade,tipo_de_via,IP — Itinerário Principal,FL,269.0
+2023,2023,Sinistralidade,tipo_de_via,Outras vias,FL,2077.0
+2023,2023,Sinistralidade,distrito,Aveiro,AcV,2868.0
+2023,2023,Sinistralidade,distrito,Beja,AcV,486.0
+2023,2023,Sinistralidade,distrito,Braga,AcV,3291.0
+2023,2023,Sinistralidade,distrito,Bragança,AcV,394.0
+2023,2023,Sinistralidade,distrito,Castelo Branco,AcV,565.0
+2023,2023,Sinistralidade,distrito,Coimbra,AcV,1602.0
+2023,2023,Sinistralidade,distrito,Évora,AcV,458.0
+2023,2023,Sinistralidade,distrito,Faro,AcV,2149.0
+2023,2023,Sinistralidade,distrito,Guarda,AcV,440.0
+2023,2023,Sinistralidade,distrito,Leiria,AcV,1802.0
+2023,2023,Sinistralidade,distrito,Lisboa,AcV,7248.0
+2023,2023,Sinistralidade,distrito,Portalegre,AcV,331.0
+2023,2023,Sinistralidade,distrito,Porto,AcV,6107.0
+2023,2023,Sinistralidade,distrito,Santarém,AcV,1592.0
+2023,2023,Sinistralidade,distrito,Setúbal,AcV,2775.0
+2023,2023,Sinistralidade,distrito,Viana do Castelo,AcV,843.0
+2023,2023,Sinistralidade,distrito,Vila Real,AcV,665.0
+2023,2023,Sinistralidade,distrito,Viseu,AcV,1358.0
+2023,2023,Sinistralidade,distrito,Açores,AcV,620.0
+2023,2023,Sinistralidade,distrito,Madeira,AcV,1001.0
+2023,2023,Sinistralidade,distrito,Aveiro,VM,44.0
+2023,2023,Sinistralidade,distrito,Beja,VM,28.0
+2023,2023,Sinistralidade,distrito,Braga,VM,50.0
+2023,2023,Sinistralidade,distrito,Bragança,VM,7.0
+2023,2023,Sinistralidade,distrito,Castelo Branco,VM,24.0
+2023,2023,Sinistralidade,distrito,Coimbra,VM,36.0
+2023,2023,Sinistralidade,distrito,Évora,VM,12.0
+2023,2023,Sinistralidade,distrito,Faro,VM,43.0
+2023,2023,Sinistralidade,distrito,Guarda,VM,15.0
+2023,2023,Sinistralidade,distrito,Leiria,VM,38.0
+2023,2023,Sinistralidade,distrito,Lisboa,VM,60.0
+2023,2023,Sinistralidade,distrito,Portalegre,VM,19.0
+2023,2023,Sinistralidade,distrito,Porto,VM,61.0
+2023,2023,Sinistralidade,distrito,Santarém,VM,45.0
+2023,2023,Sinistralidade,distrito,Setúbal,VM,59.0
+2023,2023,Sinistralidade,distrito,Viana do Castelo,VM,22.0
+2023,2023,Sinistralidade,distrito,Vila Real,VM,24.0
+2023,2023,Sinistralidade,distrito,Viseu,VM,26.0
+2023,2023,Sinistralidade,distrito,Açores,VM,18.0
+2023,2023,Sinistralidade,distrito,Madeira,VM,11.0
+2023,2023,Sinistralidade,distrito,Aveiro,FG,189.0
+2023,2023,Sinistralidade,distrito,Beja,FG,83.0
+2023,2023,Sinistralidade,distrito,Braga,FG,181.0
+2023,2023,Sinistralidade,distrito,Bragança,FG,47.0
+2023,2023,Sinistralidade,distrito,Castelo Branco,FG,72.0
+2023,2023,Sinistralidade,distrito,Coimbra,FG,83.0
+2023,2023,Sinistralidade,distrito,Évora,FG,76.0
+2023,2023,Sinistralidade,distrito,Faro,FG,184.0
+2023,2023,Sinistralidade,distrito,Guarda,FG,50.0
+2023,2023,Sinistralidade,distrito,Leiria,FG,151.0
+2023,2023,Sinistralidade,distrito,Lisboa,FG,298.0
+2023,2023,Sinistralidade,distrito,Portalegre,FG,41.0
+2023,2023,Sinistralidade,distrito,Porto,FG,216.0
+2023,2023,Sinistralidade,distrito,Santarém,FG,216.0
+2023,2023,Sinistralidade,distrito,Setúbal,FG,192.0
+2023,2023,Sinistralidade,distrito,Viana do Castelo,FG,70.0
+2023,2023,Sinistralidade,distrito,Vila Real,FG,60.0
+2023,2023,Sinistralidade,distrito,Viseu,FG,99.0
+2023,2023,Sinistralidade,distrito,Açores,FG,95.0
+2023,2023,Sinistralidade,distrito,Madeira,FG,97.0
+2023,2023,Sinistralidade,distrito,Aveiro,FL,3339.0
+2023,2023,Sinistralidade,distrito,Beja,FL,570.0
+2023,2023,Sinistralidade,distrito,Braga,FL,3951.0
+2023,2023,Sinistralidade,distrito,Bragança,FL,472.0
+2023,2023,Sinistralidade,distrito,Castelo Branco,FL,660.0
+2023,2023,Sinistralidade,distrito,Coimbra,FL,1856.0
+2023,2023,Sinistralidade,distrito,Évora,FL,532.0
+2023,2023,Sinistralidade,distrito,Faro,FL,2401.0
+2023,2023,Sinistralidade,distrito,Guarda,FL,527.0
+2023,2023,Sinistralidade,distrito,Leiria,FL,2117.0
+2023,2023,Sinistralidade,distrito,Lisboa,FL,8460.0
+2023,2023,Sinistralidade,distrito,Portalegre,FL,389.0
+2023,2023,Sinistralidade,distrito,Porto,FL,7261.0
+2023,2023,Sinistralidade,distrito,Santarém,FL,1789.0
+2023,2023,Sinistralidade,distrito,Setúbal,FL,3332.0
+2023,2023,Sinistralidade,distrito,Viana do Castelo,FL,1002.0
+2023,2023,Sinistralidade,distrito,Vila Real,FL,777.0
+2023,2023,Sinistralidade,distrito,Viseu,FL,1606.0
+2023,2023,Sinistralidade,distrito,Açores,FL,708.0
+2023,2023,Sinistralidade,distrito,Madeira,FL,1124.0
+2023,2023,Vitimas,categoria_utente,Condutor,VM,428.0
+2023,2023,Vitimas,categoria_utente,Passageiro,VM,105.0
+2023,2023,Vitimas,categoria_utente,Peão,VM,109.0
+2023,2023,Vitimas,categoria_utente,Condutor,FG,1784.0
+2023,2023,Vitimas,categoria_utente,Passageiro,FG,366.0
+2023,2023,Vitimas,categoria_utente,Peão,FG,350.0
+2023,2023,Vitimas,categoria_utente,Condutor,FL,29024.0
+2023,2023,Vitimas,categoria_utente,Passageiro,FL,9201.0
+2023,2023,Vitimas,categoria_utente,Peão,FL,4648.0
+2023,2023,Vitimas,categoria_veiculo,Peão,VM,109.0
+2023,2023,Vitimas,categoria_veiculo,Ligeiro,VM,276.0
+2023,2023,Vitimas,categoria_veiculo,Pesado,VM,9.0
+2023,2023,Vitimas,categoria_veiculo,Ciclomotor,VM,29.0
+2023,2023,Vitimas,categoria_veiculo,Motociclo ≤ 125cc,VM,48.0
+2023,2023,Vitimas,categoria_veiculo,Motociclo > 125cc,VM,117.0
+2023,2023,Vitimas,categoria_veiculo,Velocípede,VM,33.0
+2023,2023,Vitimas,categoria_veiculo,Quadriciclo,VM,9.0
+2023,2023,Vitimas,categoria_veiculo,Triciclo,VM,0.0
+2023,2023,Vitimas,categoria_veiculo,Veículo agrícola,VM,12.0
+2023,2023,Vitimas,categoria_veiculo,Outros,VM,0.0
+2023,2023,Vitimas,categoria_veiculo,Peão,FG,350.0
+2023,2023,Vitimas,categoria_veiculo,Ligeiro,FG,974.0
+2023,2023,Vitimas,categoria_veiculo,Pesado,FG,28.0
+2023,2023,Vitimas,categoria_veiculo,Ciclomotor,FG,131.0
+2023,2023,Vitimas,categoria_veiculo,Motociclo ≤ 125cc,FG,295.0
+2023,2023,Vitimas,categoria_veiculo,Motociclo > 125cc,FG,499.0
+2023,2023,Vitimas,categoria_veiculo,Velocípede,FG,180.0
+2023,2023,Vitimas,categoria_veiculo,Quadriciclo,FG,21.0
+2023,2023,Vitimas,categoria_veiculo,Triciclo,FG,5.0
+2023,2023,Vitimas,categoria_veiculo,Veículo agrícola,FG,14.0
+2023,2023,Vitimas,categoria_veiculo,Outros,FG,3.0
+2023,2023,Vitimas,categoria_veiculo,Peão,FL,4648.0
+2023,2023,Vitimas,categoria_veiculo,Ligeiro,FL,23626.0
+2023,2023,Vitimas,categoria_veiculo,Pesado,FL,503.0
+2023,2023,Vitimas,categoria_veiculo,Ciclomotor,FL,1787.0
+2023,2023,Vitimas,categoria_veiculo,Motociclo ≤ 125cc,FL,5352.0
+2023,2023,Vitimas,categoria_veiculo,Motociclo > 125cc,FL,3491.0
+2023,2023,Vitimas,categoria_veiculo,Velocípede,FL,3046.0
+2023,2023,Vitimas,categoria_veiculo,Quadriciclo,FL,243.0
+2023,2023,Vitimas,categoria_veiculo,Triciclo,FL,35.0
+2023,2023,Vitimas,categoria_veiculo,Veículo agrícola,FL,108.0
+2023,2023,Vitimas,categoria_veiculo,Outros,FL,34.0
+2023,2023,Vitimas,sexo,M,VM,510.0
+2023,2023,Vitimas,sexo,F,VM,131.0
+2023,2023,Vitimas,sexo,nd,VM,1.0
+2023,2023,Vitimas,sexo,M,FG,1911.0
+2023,2023,Vitimas,sexo,F,FG,589.0
+2023,2023,Vitimas,sexo,nd,FG,0.0
+2023,2023,Vitimas,sexo,M,FL,25389.0
+2023,2023,Vitimas,sexo,F,FL,17480.0
+2023,2023,Vitimas,sexo,nd,FL,4.0
+2023,2023,Vitimas,grupo_etario,0–14,VM,11.0
+2023,2023,Vitimas,grupo_etario,15–19,VM,34.0
+2023,2023,Vitimas,grupo_etario,20–24,VM,48.0
+2023,2023,Vitimas,grupo_etario,25–29,VM,48.0
+2023,2023,Vitimas,grupo_etario,30–34,VM,36.0
+2023,2023,Vitimas,grupo_etario,35–39,VM,41.0
+2023,2023,Vitimas,grupo_etario,40–44,VM,44.0
+2023,2023,Vitimas,grupo_etario,45–49,VM,43.0
+2023,2023,Vitimas,grupo_etario,50–54,VM,59.0
+2023,2023,Vitimas,grupo_etario,55–59,VM,39.0
+2023,2023,Vitimas,grupo_etario,60–64,VM,43.0
+2023,2023,Vitimas,grupo_etario,65–69,VM,51.0
+2023,2023,Vitimas,grupo_etario,70–74,VM,28.0
+2023,2023,Vitimas,grupo_etario,75+,VM,117.0
+2023,2023,Vitimas,grupo_etario,nd,VM,0.0
+2023,2023,Vitimas,grupo_etario,0–14,FG,75.0
+2023,2023,Vitimas,grupo_etario,15–19,FG,171.0
+2023,2023,Vitimas,grupo_etario,20–24,FG,262.0
+2023,2023,Vitimas,grupo_etario,25–29,FG,236.0
+2023,2023,Vitimas,grupo_etario,30–34,FG,207.0
+2023,2023,Vitimas,grupo_etario,35–39,FG,173.0
+2023,2023,Vitimas,grupo_etario,40–44,FG,191.0
+2023,2023,Vitimas,grupo_etario,45–49,FG,226.0
+2023,2023,Vitimas,grupo_etario,50–54,FG,178.0
+2023,2023,Vitimas,grupo_etario,55–59,FG,179.0
+2023,2023,Vitimas,grupo_etario,60–64,FG,157.0
+2023,2023,Vitimas,grupo_etario,65–69,FG,130.0
+2023,2023,Vitimas,grupo_etario,70–74,FG,103.0
+2023,2023,Vitimas,grupo_etario,75+,FG,212.0
+2023,2023,Vitimas,grupo_etario,nd,FG,0.0
+2023,2023,Vitimas,grupo_etario,0–14,FL,2201.0
+2023,2023,Vitimas,grupo_etario,15–19,FL,3292.0
+2023,2023,Vitimas,grupo_etario,20–24,FL,4697.0
+2023,2023,Vitimas,grupo_etario,25–29,FL,4217.0
+2023,2023,Vitimas,grupo_etario,30–34,FL,3569.0
+2023,2023,Vitimas,grupo_etario,35–39,FL,3242.0
+2023,2023,Vitimas,grupo_etario,40–44,FL,3151.0
+2023,2023,Vitimas,grupo_etario,45–49,FL,3354.0
+2023,2023,Vitimas,grupo_etario,50–54,FL,3120.0
+2023,2023,Vitimas,grupo_etario,55–59,FL,2677.0
+2023,2023,Vitimas,grupo_etario,60–64,FL,2461.0
+2023,2023,Vitimas,grupo_etario,65–69,FL,2008.0
+2023,2023,Vitimas,grupo_etario,70–74,FL,1778.0
+2023,2023,Vitimas,grupo_etario,75+,FL,3103.0
+2023,2023,Vitimas,grupo_etario,nd,FL,3.0
+2024,2019,Sinistralidade,mes,jan,AcV,2953.0
+2024,2019,Sinistralidade,mes,fev,AcV,2470.0
+2024,2019,Sinistralidade,mes,mar,AcV,2998.0
+2024,2019,Sinistralidade,mes,abr,AcV,2791.0
+2024,2019,Sinistralidade,mes,mai,AcV,3219.0
+2024,2019,Sinistralidade,mes,jun,AcV,2978.0
+2024,2019,Sinistralidade,mes,jul,AcV,3397.0
+2024,2019,Sinistralidade,mes,ago,AcV,3448.0
+2024,2019,Sinistralidade,mes,set,AcV,3216.0
+2024,2019,Sinistralidade,mes,out,AcV,3445.0
+2024,2019,Sinistralidade,mes,nov,AcV,3203.0
+2024,2019,Sinistralidade,mes,dez,AcV,3133.0
+2024,2024,Sinistralidade,mes,jan,AcV,2798.0
+2024,2024,Sinistralidade,mes,fev,AcV,2720.0
+2024,2024,Sinistralidade,mes,mar,AcV,2768.0
+2024,2024,Sinistralidade,mes,abr,AcV,3057.0
+2024,2024,Sinistralidade,mes,mai,AcV,3337.0
+2024,2024,Sinistralidade,mes,jun,AcV,3235.0
+2024,2024,Sinistralidade,mes,jul,AcV,3587.0
+2024,2024,Sinistralidade,mes,ago,AcV,3388.0
+2024,2024,Sinistralidade,mes,set,AcV,3366.0
+2024,2024,Sinistralidade,mes,out,AcV,3363.0
+2024,2024,Sinistralidade,mes,nov,AcV,3111.0
+2024,2024,Sinistralidade,mes,dez,AcV,3307.0
+2024,2019,Sinistralidade,mes,jan,VM,68.0
+2024,2019,Sinistralidade,mes,fev,VM,48.0
+2024,2019,Sinistralidade,mes,mar,VM,46.0
+2024,2019,Sinistralidade,mes,abr,VM,71.0
+2024,2019,Sinistralidade,mes,mai,VM,55.0
+2024,2019,Sinistralidade,mes,jun,VM,48.0
+2024,2019,Sinistralidade,mes,jul,VM,49.0
+2024,2019,Sinistralidade,mes,ago,VM,75.0
+2024,2019,Sinistralidade,mes,set,VM,65.0
+2024,2019,Sinistralidade,mes,out,VM,56.0
+2024,2019,Sinistralidade,mes,nov,VM,54.0
+2024,2019,Sinistralidade,mes,dez,VM,53.0
+2024,2024,Sinistralidade,mes,jan,VM,45.0
+2024,2024,Sinistralidade,mes,fev,VM,41.0
+2024,2024,Sinistralidade,mes,mar,VM,43.0
+2024,2024,Sinistralidade,mes,abr,VM,43.0
+2024,2024,Sinistralidade,mes,mai,VM,56.0
+2024,2024,Sinistralidade,mes,jun,VM,49.0
+2024,2024,Sinistralidade,mes,jul,VM,65.0
+2024,2024,Sinistralidade,mes,ago,VM,72.0
+2024,2024,Sinistralidade,mes,set,VM,64.0
+2024,2024,Sinistralidade,mes,out,VM,45.0
+2024,2024,Sinistralidade,mes,nov,VM,41.0
+2024,2024,Sinistralidade,mes,dez,VM,54.0
+2024,2019,Sinistralidade,mes,jan,FG,155.0
+2024,2019,Sinistralidade,mes,fev,FG,140.0
+2024,2019,Sinistralidade,mes,mar,FG,202.0
+2024,2019,Sinistralidade,mes,abr,FG,175.0
+2024,2019,Sinistralidade,mes,mai,FG,211.0
+2024,2019,Sinistralidade,mes,jun,FG,211.0
+2024,2019,Sinistralidade,mes,jul,FG,221.0
+2024,2019,Sinistralidade,mes,ago,FG,297.0
+2024,2019,Sinistralidade,mes,set,FG,226.0
+2024,2019,Sinistralidade,mes,out,FG,189.0
+2024,2019,Sinistralidade,mes,nov,FG,180.0
+2024,2019,Sinistralidade,mes,dez,FG,176.0
+2024,2024,Sinistralidade,mes,jan,FG,187.0
+2024,2024,Sinistralidade,mes,fev,FG,176.0
+2024,2024,Sinistralidade,mes,mar,FG,172.0
+2024,2024,Sinistralidade,mes,abr,FG,220.0
+2024,2024,Sinistralidade,mes,mai,FG,227.0
+2024,2024,Sinistralidade,mes,jun,FG,228.0
+2024,2024,Sinistralidade,mes,jul,FG,274.0
+2024,2024,Sinistralidade,mes,ago,FG,265.0
+2024,2024,Sinistralidade,mes,set,FG,243.0
+2024,2024,Sinistralidade,mes,out,FG,204.0
+2024,2024,Sinistralidade,mes,nov,FG,212.0
+2024,2024,Sinistralidade,mes,dez,FG,218.0
+2024,2019,Sinistralidade,mes,jan,FL,3515.0
+2024,2019,Sinistralidade,mes,fev,FL,2937.0
+2024,2019,Sinistralidade,mes,mar,FL,3603.0
+2024,2019,Sinistralidade,mes,abr,FL,3429.0
+2024,2019,Sinistralidade,mes,mai,FL,3850.0
+2024,2019,Sinistralidade,mes,jun,FL,3613.0
+2024,2019,Sinistralidade,mes,jul,FL,4147.0
+2024,2019,Sinistralidade,mes,ago,FL,4303.0
+2024,2019,Sinistralidade,mes,set,FL,3887.0
+2024,2019,Sinistralidade,mes,out,FL,4095.0
+2024,2019,Sinistralidade,mes,nov,FL,3814.0
+2024,2019,Sinistralidade,mes,dez,FL,3741.0
+2024,2024,Sinistralidade,mes,jan,FL,3245.0
+2024,2024,Sinistralidade,mes,fev,FL,3199.0
+2024,2024,Sinistralidade,mes,mar,FL,3217.0
+2024,2024,Sinistralidade,mes,abr,FL,3504.0
+2024,2024,Sinistralidade,mes,mai,FL,3864.0
+2024,2024,Sinistralidade,mes,jun,FL,3783.0
+2024,2024,Sinistralidade,mes,jul,FL,4179.0
+2024,2024,Sinistralidade,mes,ago,FL,4071.0
+2024,2024,Sinistralidade,mes,set,FL,3975.0
+2024,2024,Sinistralidade,mes,out,FL,4014.0
+2024,2024,Sinistralidade,mes,nov,FL,3687.0
+2024,2024,Sinistralidade,mes,dez,FL,3869.0
+2024,2019,Sinistralidade,dia_da_semana,Segunda,AcV,5279.0
+2024,2019,Sinistralidade,dia_da_semana,Terça,AcV,5388.0
+2024,2019,Sinistralidade,dia_da_semana,Quarta,AcV,5333.0
+2024,2019,Sinistralidade,dia_da_semana,Quinta,AcV,5593.0
+2024,2019,Sinistralidade,dia_da_semana,Sexta,AcV,5789.0
+2024,2019,Sinistralidade,dia_da_semana,Sábado,AcV,5274.0
+2024,2019,Sinistralidade,dia_da_semana,Domingo,AcV,4595.0
+2024,2024,Sinistralidade,dia_da_semana,Segunda,AcV,5499.0
+2024,2024,Sinistralidade,dia_da_semana,Terça,AcV,5592.0
+2024,2024,Sinistralidade,dia_da_semana,Quarta,AcV,5611.0
+2024,2024,Sinistralidade,dia_da_semana,Quinta,AcV,5436.0
+2024,2024,Sinistralidade,dia_da_semana,Sexta,AcV,5981.0
+2024,2024,Sinistralidade,dia_da_semana,Sábado,AcV,5181.0
+2024,2024,Sinistralidade,dia_da_semana,Domingo,AcV,4737.0
+2024,2019,Sinistralidade,dia_da_semana,Segunda,VM,91.0
+2024,2019,Sinistralidade,dia_da_semana,Terça,VM,84.0
+2024,2019,Sinistralidade,dia_da_semana,Quarta,VM,98.0
+2024,2019,Sinistralidade,dia_da_semana,Quinta,VM,88.0
+2024,2019,Sinistralidade,dia_da_semana,Sexta,VM,104.0
+2024,2019,Sinistralidade,dia_da_semana,Sábado,VM,108.0
+2024,2019,Sinistralidade,dia_da_semana,Domingo,VM,115.0
+2024,2024,Sinistralidade,dia_da_semana,Segunda,VM,60.0
+2024,2024,Sinistralidade,dia_da_semana,Terça,VM,81.0
+2024,2024,Sinistralidade,dia_da_semana,Quarta,VM,71.0
+2024,2024,Sinistralidade,dia_da_semana,Quinta,VM,79.0
+2024,2024,Sinistralidade,dia_da_semana,Sexta,VM,102.0
+2024,2024,Sinistralidade,dia_da_semana,Sábado,VM,100.0
+2024,2024,Sinistralidade,dia_da_semana,Domingo,VM,125.0
+2024,2019,Sinistralidade,dia_da_semana,Segunda,FG,255.0
+2024,2019,Sinistralidade,dia_da_semana,Terça,FG,326.0
+2024,2019,Sinistralidade,dia_da_semana,Quarta,FG,284.0
+2024,2019,Sinistralidade,dia_da_semana,Quinta,FG,303.0
+2024,2019,Sinistralidade,dia_da_semana,Sexta,FG,365.0
+2024,2019,Sinistralidade,dia_da_semana,Sábado,FG,441.0
+2024,2019,Sinistralidade,dia_da_semana,Domingo,FG,409.0
+2024,2024,Sinistralidade,dia_da_semana,Segunda,FG,355.0
+2024,2024,Sinistralidade,dia_da_semana,Terça,FG,346.0
+2024,2024,Sinistralidade,dia_da_semana,Quarta,FG,362.0
+2024,2024,Sinistralidade,dia_da_semana,Quinta,FG,294.0
+2024,2024,Sinistralidade,dia_da_semana,Sexta,FG,393.0
+2024,2024,Sinistralidade,dia_da_semana,Sábado,FG,432.0
+2024,2024,Sinistralidade,dia_da_semana,Domingo,FG,444.0
+2024,2019,Sinistralidade,dia_da_semana,Segunda,FL,6330.0
+2024,2019,Sinistralidade,dia_da_semana,Terça,FL,6452.0
+2024,2019,Sinistralidade,dia_da_semana,Quarta,FL,6384.0
+2024,2019,Sinistralidade,dia_da_semana,Quinta,FL,6588.0
+2024,2019,Sinistralidade,dia_da_semana,Sexta,FL,6901.0
+2024,2019,Sinistralidade,dia_da_semana,Sábado,FL,6454.0
+2024,2019,Sinistralidade,dia_da_semana,Domingo,FL,5825.0
+2024,2024,Sinistralidade,dia_da_semana,Segunda,FL,6365.0
+2024,2024,Sinistralidade,dia_da_semana,Terça,FL,6508.0
+2024,2024,Sinistralidade,dia_da_semana,Quarta,FL,6418.0
+2024,2024,Sinistralidade,dia_da_semana,Quinta,FL,6359.0
+2024,2024,Sinistralidade,dia_da_semana,Sexta,FL,6954.0
+2024,2024,Sinistralidade,dia_da_semana,Sábado,FL,6201.0
+2024,2024,Sinistralidade,dia_da_semana,Domingo,FL,5802.0
+2024,2019,Sinistralidade,periodo_horario,[00:00-03:00[,AcV,1387.0
+2024,2019,Sinistralidade,periodo_horario,[03:00-06:00[,AcV,797.0
+2024,2019,Sinistralidade,periodo_horario,[06:00-09:00[,AcV,4157.0
+2024,2019,Sinistralidade,periodo_horario,[09:00-12:00[,AcV,6047.0
+2024,2019,Sinistralidade,periodo_horario,[12:00-15:00[,AcV,6561.0
+2024,2019,Sinistralidade,periodo_horario,[15:00-18:00[,AcV,7745.0
+2024,2019,Sinistralidade,periodo_horario,[18:00-21:00[,AcV,7463.0
+2024,2019,Sinistralidade,periodo_horario,[21:00-00:00[,AcV,3094.0
+2024,2024,Sinistralidade,periodo_horario,[00:00-03:00[,AcV,1309.0
+2024,2024,Sinistralidade,periodo_horario,[03:00-06:00[,AcV,779.0
+2024,2024,Sinistralidade,periodo_horario,[06:00-09:00[,AcV,4367.0
+2024,2024,Sinistralidade,periodo_horario,[09:00-12:00[,AcV,6404.0
+2024,2024,Sinistralidade,periodo_horario,[12:00-15:00[,AcV,6837.0
+2024,2024,Sinistralidade,periodo_horario,[15:00-18:00[,AcV,8095.0
+2024,2024,Sinistralidade,periodo_horario,[18:00-21:00[,AcV,7282.0
+2024,2024,Sinistralidade,periodo_horario,[21:00-00:00[,AcV,2964.0
+2024,2019,Sinistralidade,periodo_horario,[00:00-03:00[,VM,43.0
+2024,2019,Sinistralidade,periodo_horario,[03:00-06:00[,VM,26.0
+2024,2019,Sinistralidade,periodo_horario,[06:00-09:00[,VM,57.0
+2024,2019,Sinistralidade,periodo_horario,[09:00-12:00[,VM,83.0
+2024,2019,Sinistralidade,periodo_horario,[12:00-15:00[,VM,78.0
+2024,2019,Sinistralidade,periodo_horario,[15:00-18:00[,VM,142.0
+2024,2019,Sinistralidade,periodo_horario,[18:00-21:00[,VM,181.0
+2024,2019,Sinistralidade,periodo_horario,[21:00-00:00[,VM,78.0
+2024,2024,Sinistralidade,periodo_horario,[00:00-03:00[,VM,43.0
+2024,2024,Sinistralidade,periodo_horario,[03:00-06:00[,VM,32.0
+2024,2024,Sinistralidade,periodo_horario,[06:00-09:00[,VM,86.0
+2024,2024,Sinistralidade,periodo_horario,[09:00-12:00[,VM,65.0
+2024,2024,Sinistralidade,periodo_horario,[12:00-15:00[,VM,83.0
+2024,2024,Sinistralidade,periodo_horario,[15:00-18:00[,VM,112.0
+2024,2024,Sinistralidade,periodo_horario,[18:00-21:00[,VM,131.0
+2024,2024,Sinistralidade,periodo_horario,[21:00-00:00[,VM,66.0
+2024,2019,Sinistralidade,periodo_horario,[00:00-03:00[,FG,155.0
+2024,2019,Sinistralidade,periodo_horario,[03:00-06:00[,FG,99.0
+2024,2019,Sinistralidade,periodo_horario,[06:00-09:00[,FG,225.0
+2024,2019,Sinistralidade,periodo_horario,[09:00-12:00[,FG,294.0
+2024,2019,Sinistralidade,periodo_horario,[12:00-15:00[,FG,326.0
+2024,2019,Sinistralidade,periodo_horario,[15:00-18:00[,FG,464.0
+2024,2019,Sinistralidade,periodo_horario,[18:00-21:00[,FG,534.0
+2024,2019,Sinistralidade,periodo_horario,[21:00-00:00[,FG,286.0
+2024,2024,Sinistralidade,periodo_horario,[00:00-03:00[,FG,136.0
+2024,2024,Sinistralidade,periodo_horario,[03:00-06:00[,FG,82.0
+2024,2024,Sinistralidade,periodo_horario,[06:00-09:00[,FG,282.0
+2024,2024,Sinistralidade,periodo_horario,[09:00-12:00[,FG,320.0
+2024,2024,Sinistralidade,periodo_horario,[12:00-15:00[,FG,439.0
+2024,2024,Sinistralidade,periodo_horario,[15:00-18:00[,FG,542.0
+2024,2024,Sinistralidade,periodo_horario,[18:00-21:00[,FG,579.0
+2024,2024,Sinistralidade,periodo_horario,[21:00-00:00[,FG,246.0
+2024,2019,Sinistralidade,periodo_horario,[00:00-03:00[,FL,1656.0
+2024,2019,Sinistralidade,periodo_horario,[03:00-06:00[,FL,937.0
+2024,2019,Sinistralidade,periodo_horario,[06:00-09:00[,FL,4975.0
+2024,2019,Sinistralidade,periodo_horario,[09:00-12:00[,FL,7098.0
+2024,2019,Sinistralidade,periodo_horario,[12:00-15:00[,FL,7969.0
+2024,2019,Sinistralidade,periodo_horario,[15:00-18:00[,FL,9561.0
+2024,2019,Sinistralidade,periodo_horario,[18:00-21:00[,FL,8971.0
+2024,2019,Sinistralidade,periodo_horario,[21:00-00:00[,FL,3767.0
+2024,2024,Sinistralidade,periodo_horario,[00:00-03:00[,FL,1558.0
+2024,2024,Sinistralidade,periodo_horario,[03:00-06:00[,FL,890.0
+2024,2024,Sinistralidade,periodo_horario,[06:00-09:00[,FL,5094.0
+2024,2024,Sinistralidade,periodo_horario,[09:00-12:00[,FL,7391.0
+2024,2024,Sinistralidade,periodo_horario,[12:00-15:00[,FL,8075.0
+2024,2024,Sinistralidade,periodo_horario,[15:00-18:00[,FL,9572.0
+2024,2024,Sinistralidade,periodo_horario,[18:00-21:00[,FL,8528.0
+2024,2024,Sinistralidade,periodo_horario,[21:00-00:00[,FL,3499.0
+2024,2019,Sinistralidade,condicoes_atmosfericas,Bom tempo,AcV,29835.0
+2024,2019,Sinistralidade,condicoes_atmosfericas,Chuva,AcV,7055.0
+2024,2019,Sinistralidade,condicoes_atmosfericas,Nevoeiro,AcV,234.0
+2024,2019,Sinistralidade,condicoes_atmosfericas,Vento,AcV,30.0
+2024,2019,Sinistralidade,condicoes_atmosfericas,Fumo,AcV,5.0
+2024,2019,Sinistralidade,condicoes_atmosfericas,Neve/Granizo,AcV,31.0
+2024,2019,Sinistralidade,condicoes_atmosfericas,Não declarado,AcV,53.0
+2024,2024,Sinistralidade,condicoes_atmosfericas,Bom tempo,AcV,31629.0
+2024,2024,Sinistralidade,condicoes_atmosfericas,Chuva,AcV,6074.0
+2024,2024,Sinistralidade,condicoes_atmosfericas,Nevoeiro,AcV,210.0
+2024,2024,Sinistralidade,condicoes_atmosfericas,Vento,AcV,55.0
+2024,2024,Sinistralidade,condicoes_atmosfericas,Fumo,AcV,2.0
+2024,2024,Sinistralidade,condicoes_atmosfericas,Neve/Granizo,AcV,19.0
+2024,2024,Sinistralidade,condicoes_atmosfericas,Não declarado,AcV,41.0
+2024,2019,Sinistralidade,condicoes_atmosfericas,Bom tempo,VM,593.0
+2024,2019,Sinistralidade,condicoes_atmosfericas,Chuva,VM,88.0
+2024,2019,Sinistralidade,condicoes_atmosfericas,Nevoeiro,VM,3.0
+2024,2019,Sinistralidade,condicoes_atmosfericas,Vento,VM,1.0
+2024,2019,Sinistralidade,condicoes_atmosfericas,Fumo,VM,2.0
+2024,2019,Sinistralidade,condicoes_atmosfericas,Neve/Granizo,VM,1.0
+2024,2019,Sinistralidade,condicoes_atmosfericas,Não declarado,VM,0.0
+2024,2024,Sinistralidade,condicoes_atmosfericas,Bom tempo,VM,544.0
+2024,2024,Sinistralidade,condicoes_atmosfericas,Chuva,VM,66.0
+2024,2024,Sinistralidade,condicoes_atmosfericas,Nevoeiro,VM,5.0
+2024,2024,Sinistralidade,condicoes_atmosfericas,Vento,VM,3.0
+2024,2024,Sinistralidade,condicoes_atmosfericas,Fumo,VM,0.0
+2024,2024,Sinistralidade,condicoes_atmosfericas,Neve/Granizo,VM,0.0
+2024,2024,Sinistralidade,condicoes_atmosfericas,Não declarado,VM,0.0
+2024,2019,Sinistralidade,condicoes_atmosfericas,Bom tempo,FG,2031.0
+2024,2019,Sinistralidade,condicoes_atmosfericas,Chuva,FG,313.0
+2024,2019,Sinistralidade,condicoes_atmosfericas,Nevoeiro,FG,30.0
+2024,2019,Sinistralidade,condicoes_atmosfericas,Vento,FG,3.0
+2024,2019,Sinistralidade,condicoes_atmosfericas,Fumo,FG,5.0
+2024,2019,Sinistralidade,condicoes_atmosfericas,Neve/Granizo,FG,1.0
+2024,2019,Sinistralidade,condicoes_atmosfericas,Não declarado,FG,0.0
+2024,2024,Sinistralidade,condicoes_atmosfericas,Bom tempo,FG,2271.0
+2024,2024,Sinistralidade,condicoes_atmosfericas,Chuva,FG,330.0
+2024,2024,Sinistralidade,condicoes_atmosfericas,Nevoeiro,FG,20.0
+2024,2024,Sinistralidade,condicoes_atmosfericas,Vento,FG,2.0
+2024,2024,Sinistralidade,condicoes_atmosfericas,Fumo,FG,0.0
+2024,2024,Sinistralidade,condicoes_atmosfericas,Neve/Granizo,FG,1.0
+2024,2024,Sinistralidade,condicoes_atmosfericas,Não declarado,FG,2.0
+2024,2019,Sinistralidade,condicoes_atmosfericas,Bom tempo,FL,35778.0
+2024,2019,Sinistralidade,condicoes_atmosfericas,Chuva,FL,8682.0
+2024,2019,Sinistralidade,condicoes_atmosfericas,Nevoeiro,FL,302.0
+2024,2019,Sinistralidade,condicoes_atmosfericas,Vento,FL,29.0
+2024,2019,Sinistralidade,condicoes_atmosfericas,Fumo,FL,7.0
+2024,2019,Sinistralidade,condicoes_atmosfericas,Neve/Granizo,FL,55.0
+2024,2019,Sinistralidade,condicoes_atmosfericas,Não declarado,FL,67.0
+2024,2024,Sinistralidade,condicoes_atmosfericas,Bom tempo,FL,36834.0
+2024,2024,Sinistralidade,condicoes_atmosfericas,Chuva,FL,7379.0
+2024,2024,Sinistralidade,condicoes_atmosfericas,Nevoeiro,FL,251.0
+2024,2024,Sinistralidade,condicoes_atmosfericas,Vento,FL,57.0
+2024,2024,Sinistralidade,condicoes_atmosfericas,Fumo,FL,2.0
+2024,2024,Sinistralidade,condicoes_atmosfericas,Neve/Granizo,FL,30.0
+2024,2024,Sinistralidade,condicoes_atmosfericas,Não declarado,FL,41.0
+2024,2019,Sinistralidade,luminosidade,Dia,AcV,26208.0
+2024,2019,Sinistralidade,luminosidade,noite,AcV,9463.0
+2024,2019,Sinistralidade,luminosidade,aurora/crepusculo,AcV,1559.0
+2024,2019,Sinistralidade,luminosidade,nd,AcV,21.0
+2024,2024,Sinistralidade,luminosidade,Dia,AcV,27981.0
+2024,2024,Sinistralidade,luminosidade,noite,AcV,9016.0
+2024,2024,Sinistralidade,luminosidade,aurora/crepusculo,AcV,1040.0
+2024,2024,Sinistralidade,luminosidade,nd,AcV,0.0
+2024,2019,Sinistralidade,luminosidade,Dia,VM,406.0
+2024,2019,Sinistralidade,luminosidade,noite,VM,256.0
+2024,2019,Sinistralidade,luminosidade,aurora/crepusculo,VM,26.0
+2024,2019,Sinistralidade,luminosidade,nd,VM,0.0
+2024,2024,Sinistralidade,luminosidade,Dia,VM,368.0
+2024,2024,Sinistralidade,luminosidade,noite,VM,222.0
+2024,2024,Sinistralidade,luminosidade,aurora/crepusculo,VM,28.0
+2024,2024,Sinistralidade,luminosidade,nd,VM,0.0
+2024,2019,Sinistralidade,luminosidade,Dia,FG,1434.0
+2024,2019,Sinistralidade,luminosidade,noite,FG,843.0
+2024,2019,Sinistralidade,luminosidade,aurora/crepusculo,FG,105.0
+2024,2019,Sinistralidade,luminosidade,nd,FG,1.0
+2024,2024,Sinistralidade,luminosidade,Dia,FG,1761.0
+2024,2024,Sinistralidade,luminosidade,noite,FG,761.0
+2024,2024,Sinistralidade,luminosidade,aurora/crepusculo,FG,104.0
+2024,2024,Sinistralidade,luminosidade,nd,FG,0.0
+2024,2019,Sinistralidade,luminosidade,Dia,FL,31690.0
+2024,2019,Sinistralidade,luminosidade,noite,FL,11350.0
+2024,2019,Sinistralidade,luminosidade,aurora/crepusculo,FL,1867.0
+2024,2019,Sinistralidade,luminosidade,nd,FL,27.0
+2024,2024,Sinistralidade,luminosidade,Dia,FL,32851.0
+2024,2024,Sinistralidade,luminosidade,noite,FL,10556.0
+2024,2024,Sinistralidade,luminosidade,aurora/crepusculo,FL,1200.0
+2024,2024,Sinistralidade,luminosidade,nd,FL,0.0
+2024,2019,Sinistralidade,natureza_acidente,atropelamento,AcV,5565.0
+2024,2019,Sinistralidade,natureza_acidente,colisao,AcV,19518.0
+2024,2019,Sinistralidade,natureza_acidente,despiste,AcV,12168.0
+2024,2024,Sinistralidade,natureza_acidente,atropelamento,AcV,5073.0
+2024,2024,Sinistralidade,natureza_acidente,colisao,AcV,20356.0
+2024,2024,Sinistralidade,natureza_acidente,despiste,AcV,12608.0
+2024,2019,Sinistralidade,natureza_acidente,atropelamento,VM,134.0
+2024,2019,Sinistralidade,natureza_acidente,colisao,VM,265.0
+2024,2019,Sinistralidade,natureza_acidente,despiste,VM,289.0
+2024,2024,Sinistralidade,natureza_acidente,atropelamento,VM,107.0
+2024,2024,Sinistralidade,natureza_acidente,colisao,VM,275.0
+2024,2024,Sinistralidade,natureza_acidente,despiste,VM,236.0
+2024,2019,Sinistralidade,natureza_acidente,atropelamento,FG,427.0
+2024,2019,Sinistralidade,natureza_acidente,colisao,FG,1012.0
+2024,2019,Sinistralidade,natureza_acidente,despiste,FG,944.0
+2024,2024,Sinistralidade,natureza_acidente,atropelamento,FG,404.0
+2024,2024,Sinistralidade,natureza_acidente,colisao,FG,1214.0
+2024,2024,Sinistralidade,natureza_acidente,despiste,FG,1008.0
+2024,2019,Sinistralidade,natureza_acidente,atropelamento,FL,5513.0
+2024,2019,Sinistralidade,natureza_acidente,colisao,FL,25880.0
+2024,2019,Sinistralidade,natureza_acidente,despiste,FL,13541.0
+2024,2024,Sinistralidade,natureza_acidente,atropelamento,FL,5030.0
+2024,2024,Sinistralidade,natureza_acidente,colisao,FL,26016.0
+2024,2024,Sinistralidade,natureza_acidente,despiste,FL,13561.0
+2024,2019,Sinistralidade,localizacao,dentro das localidades,AcV,29438.0
+2024,2019,Sinistralidade,localizacao,fora das localidades,AcV,7813.0
+2024,2024,Sinistralidade,localizacao,dentro das localidades,AcV,30075.0
+2024,2024,Sinistralidade,localizacao,fora das localidades,AcV,7962.0
+2024,2019,Sinistralidade,localizacao,dentro das localidades,VM,394.0
+2024,2019,Sinistralidade,localizacao,fora das localidades,VM,294.0
+2024,2024,Sinistralidade,localizacao,dentro das localidades,VM,355.0
+2024,2024,Sinistralidade,localizacao,fora das localidades,VM,263.0
+2024,2019,Sinistralidade,localizacao,dentro das localidades,FG,1559.0
+2024,2019,Sinistralidade,localizacao,fora das localidades,FG,824.0
+2024,2024,Sinistralidade,localizacao,dentro das localidades,FG,1782.0
+2024,2024,Sinistralidade,localizacao,fora das localidades,FG,844.0
+2024,2019,Sinistralidade,localizacao,dentro das localidades,FL,34669.0
+2024,2019,Sinistralidade,localizacao,fora das localidades,FL,10265.0
+2024,2024,Sinistralidade,localizacao,dentro das localidades,FL,34481.0
+2024,2024,Sinistralidade,localizacao,fora das localidades,FL,10126.0
+2024,2019,Sinistralidade,tipo_de_via,AE — Auto-estrada,AcV,2146.0
+2024,2019,Sinistralidade,tipo_de_via,Arruamento,AcV,24298.0
+2024,2019,Sinistralidade,tipo_de_via,EM — Estrada Municipal,AcV,1335.0
+2024,2019,Sinistralidade,tipo_de_via,EN — Estrada Nacional,AcV,6372.0
+2024,2019,Sinistralidade,tipo_de_via,ER — Estrada Regional,AcV,361.0
+2024,2019,Sinistralidade,tipo_de_via,IC — Itinerário Complementar,AcV,966.0
+2024,2019,Sinistralidade,tipo_de_via,IP — Itinerário Principal,AcV,263.0
+2024,2019,Sinistralidade,tipo_de_via,Outras vias,AcV,1510.0
+2024,2024,Sinistralidade,tipo_de_via,AE — Auto-estrada,AcV,2172.0
+2024,2024,Sinistralidade,tipo_de_via,Arruamento,AcV,23819.0
+2024,2024,Sinistralidade,tipo_de_via,EM — Estrada Municipal,AcV,1234.0
+2024,2024,Sinistralidade,tipo_de_via,EN — Estrada Nacional,AcV,7229.0
+2024,2024,Sinistralidade,tipo_de_via,ER — Estrada Regional,AcV,515.0
+2024,2024,Sinistralidade,tipo_de_via,IC — Itinerário Complementar,AcV,948.0
+2024,2024,Sinistralidade,tipo_de_via,IP — Itinerário Principal,AcV,242.0
+2024,2024,Sinistralidade,tipo_de_via,Outras vias,AcV,1878.0
+2024,2019,Sinistralidade,tipo_de_via,AE — Auto-estrada,VM,67.0
+2024,2019,Sinistralidade,tipo_de_via,Arruamento,VM,295.0
+2024,2019,Sinistralidade,tipo_de_via,EM — Estrada Municipal,VM,40.0
+2024,2019,Sinistralidade,tipo_de_via,EN — Estrada Nacional,VM,180.0
+2024,2019,Sinistralidade,tipo_de_via,ER — Estrada Regional,VM,10.0
+2024,2019,Sinistralidade,tipo_de_via,IC — Itinerário Complementar,VM,31.0
+2024,2019,Sinistralidade,tipo_de_via,IP — Itinerário Principal,VM,19.0
+2024,2019,Sinistralidade,tipo_de_via,Outras vias,VM,46.0
+2024,2024,Sinistralidade,tipo_de_via,AE — Auto-estrada,VM,46.0
+2024,2024,Sinistralidade,tipo_de_via,Arruamento,VM,211.0
+2024,2024,Sinistralidade,tipo_de_via,EM — Estrada Municipal,VM,32.0
+2024,2024,Sinistralidade,tipo_de_via,EN — Estrada Nacional,VM,217.0
+2024,2024,Sinistralidade,tipo_de_via,ER — Estrada Regional,VM,12.0
+2024,2024,Sinistralidade,tipo_de_via,IC — Itinerário Complementar,VM,34.0
+2024,2024,Sinistralidade,tipo_de_via,IP — Itinerário Principal,VM,11.0
+2024,2024,Sinistralidade,tipo_de_via,Outras vias,VM,55.0
+2024,2019,Sinistralidade,tipo_de_via,AE — Auto-estrada,FG,168.0
+2024,2019,Sinistralidade,tipo_de_via,Arruamento,FG,1204.0
+2024,2019,Sinistralidade,tipo_de_via,EM — Estrada Municipal,FG,157.0
+2024,2019,Sinistralidade,tipo_de_via,EN — Estrada Nacional,FG,549.0
+2024,2019,Sinistralidade,tipo_de_via,ER — Estrada Regional,FG,32.0
+2024,2019,Sinistralidade,tipo_de_via,IC — Itinerário Complementar,FG,82.0
+2024,2019,Sinistralidade,tipo_de_via,IP — Itinerário Principal,FG,26.0
+2024,2019,Sinistralidade,tipo_de_via,Outras vias,FG,165.0
+2024,2024,Sinistralidade,tipo_de_via,AE — Auto-estrada,FG,150.0
+2024,2024,Sinistralidade,tipo_de_via,Arruamento,FG,1241.0
+2024,2024,Sinistralidade,tipo_de_via,EM — Estrada Municipal,FG,144.0
+2024,2024,Sinistralidade,tipo_de_via,EN — Estrada Nacional,FG,734.0
+2024,2024,Sinistralidade,tipo_de_via,ER — Estrada Regional,FG,70.0
+2024,2024,Sinistralidade,tipo_de_via,IC — Itinerário Complementar,FG,76.0
+2024,2024,Sinistralidade,tipo_de_via,IP — Itinerário Principal,FG,24.0
+2024,2024,Sinistralidade,tipo_de_via,Outras vias,FG,187.0
+2024,2019,Sinistralidade,tipo_de_via,AE — Auto-estrada,FL,3084.0
+2024,2019,Sinistralidade,tipo_de_via,Arruamento,FL,28157.0
+2024,2019,Sinistralidade,tipo_de_via,EM — Estrada Municipal,FL,1609.0
+2024,2019,Sinistralidade,tipo_de_via,EN — Estrada Nacional,FL,8241.0
+2024,2019,Sinistralidade,tipo_de_via,ER — Estrada Regional,FL,468.0
+2024,2019,Sinistralidade,tipo_de_via,IC — Itinerário Complementar,FL,1265.0
+2024,2019,Sinistralidade,tipo_de_via,IP — Itinerário Principal,FL,349.0
+2024,2019,Sinistralidade,tipo_de_via,Outras vias,FL,1761.0
+2024,2024,Sinistralidade,tipo_de_via,AE — Auto-estrada,FL,3024.0
+2024,2024,Sinistralidade,tipo_de_via,Arruamento,FL,26924.0
+2024,2024,Sinistralidade,tipo_de_via,EM — Estrada Municipal,FL,1376.0
+2024,2024,Sinistralidade,tipo_de_via,EN — Estrada Nacional,FL,8985.0
+2024,2024,Sinistralidade,tipo_de_via,ER — Estrada Regional,FL,639.0
+2024,2024,Sinistralidade,tipo_de_via,IC — Itinerário Complementar,FL,1206.0
+2024,2024,Sinistralidade,tipo_de_via,IP — Itinerário Principal,FL,326.0
+2024,2024,Sinistralidade,tipo_de_via,Outras vias,FL,2127.0
+2024,2019,Sinistralidade,distrito,Aveiro,AcV,2815.0
+2024,2019,Sinistralidade,distrito,Beja,AcV,468.0
+2024,2019,Sinistralidade,distrito,Braga,AcV,3180.0
+2024,2019,Sinistralidade,distrito,Bragança,AcV,412.0
+2024,2019,Sinistralidade,distrito,Castelo Branco,AcV,527.0
+2024,2019,Sinistralidade,distrito,Coimbra,AcV,1624.0
+2024,2019,Sinistralidade,distrito,Évora,AcV,444.0
+2024,2019,Sinistralidade,distrito,Faro,AcV,2154.0
+2024,2019,Sinistralidade,distrito,Guarda,AcV,433.0
+2024,2019,Sinistralidade,distrito,Leiria,AcV,1822.0
+2024,2019,Sinistralidade,distrito,Lisboa,AcV,8232.0
+2024,2019,Sinistralidade,distrito,Portalegre,AcV,303.0
+2024,2019,Sinistralidade,distrito,Porto,AcV,6245.0
+2024,2019,Sinistralidade,distrito,Santarém,AcV,1612.0
+2024,2019,Sinistralidade,distrito,Setúbal,AcV,2605.0
+2024,2019,Sinistralidade,distrito,Viana do Castelo,AcV,859.0
+2024,2019,Sinistralidade,distrito,Vila Real,AcV,654.0
+2024,2019,Sinistralidade,distrito,Viseu,AcV,1315.0
+2024,2019,Sinistralidade,distrito,Açores,AcV,611.0
+2024,2019,Sinistralidade,distrito,Madeira,AcV,936.0
+2024,2024,Sinistralidade,distrito,Aveiro,AcV,2898.0
+2024,2024,Sinistralidade,distrito,Beja,AcV,520.0
+2024,2024,Sinistralidade,distrito,Braga,AcV,3311.0
+2024,2024,Sinistralidade,distrito,Bragança,AcV,393.0
+2024,2024,Sinistralidade,distrito,Castelo Branco,AcV,547.0
+2024,2024,Sinistralidade,distrito,Coimbra,AcV,1635.0
+2024,2024,Sinistralidade,distrito,Évora,AcV,515.0
+2024,2024,Sinistralidade,distrito,Faro,AcV,2363.0
+2024,2024,Sinistralidade,distrito,Guarda,AcV,480.0
+2024,2024,Sinistralidade,distrito,Leiria,AcV,1857.0
+2024,2024,Sinistralidade,distrito,Lisboa,AcV,7694.0
+2024,2024,Sinistralidade,distrito,Portalegre,AcV,326.0
+2024,2024,Sinistralidade,distrito,Porto,AcV,6384.0
+2024,2024,Sinistralidade,distrito,Santarém,AcV,1656.0
+2024,2024,Sinistralidade,distrito,Setúbal,AcV,2724.0
+2024,2024,Sinistralidade,distrito,Viana do Castelo,AcV,945.0
+2024,2024,Sinistralidade,distrito,Vila Real,AcV,669.0
+2024,2024,Sinistralidade,distrito,Viseu,AcV,1421.0
+2024,2024,Sinistralidade,distrito,Açores,AcV,681.0
+2024,2024,Sinistralidade,distrito,Madeira,AcV,1018.0
+2024,2019,Sinistralidade,distrito,Aveiro,VM,42.0
+2024,2019,Sinistralidade,distrito,Beja,VM,37.0
+2024,2019,Sinistralidade,distrito,Braga,VM,45.0
+2024,2019,Sinistralidade,distrito,Bragança,VM,8.0
+2024,2019,Sinistralidade,distrito,Castelo Branco,VM,14.0
+2024,2019,Sinistralidade,distrito,Coimbra,VM,40.0
+2024,2019,Sinistralidade,distrito,Évora,VM,17.0
+2024,2019,Sinistralidade,distrito,Faro,VM,44.0
+2024,2019,Sinistralidade,distrito,Guarda,VM,19.0
+2024,2019,Sinistralidade,distrito,Leiria,VM,45.0
+2024,2019,Sinistralidade,distrito,Lisboa,VM,76.0
+2024,2019,Sinistralidade,distrito,Portalegre,VM,17.0
+2024,2019,Sinistralidade,distrito,Porto,VM,79.0
+2024,2019,Sinistralidade,distrito,Santarém,VM,41.0
+2024,2019,Sinistralidade,distrito,Setúbal,VM,32.0
+2024,2019,Sinistralidade,distrito,Viana do Castelo,VM,18.0
+2024,2019,Sinistralidade,distrito,Vila Real,VM,14.0
+2024,2019,Sinistralidade,distrito,Viseu,VM,38.0
+2024,2019,Sinistralidade,distrito,Açores,VM,21.0
+2024,2019,Sinistralidade,distrito,Madeira,VM,41.0
+2024,2024,Sinistralidade,distrito,Aveiro,VM,39.0
+2024,2024,Sinistralidade,distrito,Beja,VM,28.0
+2024,2024,Sinistralidade,distrito,Braga,VM,43.0
+2024,2024,Sinistralidade,distrito,Bragança,VM,10.0
+2024,2024,Sinistralidade,distrito,Castelo Branco,VM,14.0
+2024,2024,Sinistralidade,distrito,Coimbra,VM,32.0
+2024,2024,Sinistralidade,distrito,Évora,VM,16.0
+2024,2024,Sinistralidade,distrito,Faro,VM,43.0
+2024,2024,Sinistralidade,distrito,Guarda,VM,19.0
+2024,2024,Sinistralidade,distrito,Leiria,VM,45.0
+2024,2024,Sinistralidade,distrito,Lisboa,VM,76.0
+2024,2024,Sinistralidade,distrito,Portalegre,VM,11.0
+2024,2024,Sinistralidade,distrito,Porto,VM,76.0
+2024,2024,Sinistralidade,distrito,Santarém,VM,39.0
+2024,2024,Sinistralidade,distrito,Setúbal,VM,40.0
+2024,2024,Sinistralidade,distrito,Viana do Castelo,VM,16.0
+2024,2024,Sinistralidade,distrito,Vila Real,VM,15.0
+2024,2024,Sinistralidade,distrito,Viseu,VM,33.0
+2024,2024,Sinistralidade,distrito,Açores,VM,12.0
+2024,2024,Sinistralidade,distrito,Madeira,VM,11.0
+2024,2019,Sinistralidade,distrito,Aveiro,FG,135.0
+2024,2019,Sinistralidade,distrito,Beja,FG,68.0
+2024,2019,Sinistralidade,distrito,Braga,FG,153.0
+2024,2019,Sinistralidade,distrito,Bragança,FG,48.0
+2024,2019,Sinistralidade,distrito,Castelo Branco,FG,66.0
+2024,2019,Sinistralidade,distrito,Coimbra,FG,79.0
+2024,2019,Sinistralidade,distrito,Évora,FG,71.0
+2024,2019,Sinistralidade,distrito,Faro,FG,214.0
+2024,2019,Sinistralidade,distrito,Guarda,FG,58.0
+2024,2019,Sinistralidade,distrito,Leiria,FG,123.0
+2024,2019,Sinistralidade,distrito,Lisboa,FG,337.0
+2024,2019,Sinistralidade,distrito,Portalegre,FG,52.0
+2024,2019,Sinistralidade,distrito,Porto,FG,205.0
+2024,2019,Sinistralidade,distrito,Santarém,FG,211.0
+2024,2019,Sinistralidade,distrito,Setúbal,FG,159.0
+2024,2019,Sinistralidade,distrito,Viana do Castelo,FG,53.0
+2024,2019,Sinistralidade,distrito,Vila Real,FG,46.0
+2024,2019,Sinistralidade,distrito,Viseu,FG,90.0
+2024,2019,Sinistralidade,distrito,Açores,FG,106.0
+2024,2019,Sinistralidade,distrito,Madeira,FG,109.0
+2024,2024,Sinistralidade,distrito,Aveiro,FG,190.0
+2024,2024,Sinistralidade,distrito,Beja,FG,106.0
+2024,2024,Sinistralidade,distrito,Braga,FG,220.0
+2024,2024,Sinistralidade,distrito,Bragança,FG,48.0
+2024,2024,Sinistralidade,distrito,Castelo Branco,FG,64.0
+2024,2024,Sinistralidade,distrito,Coimbra,FG,103.0
+2024,2024,Sinistralidade,distrito,Évora,FG,68.0
+2024,2024,Sinistralidade,distrito,Faro,FG,199.0
+2024,2024,Sinistralidade,distrito,Guarda,FG,48.0
+2024,2024,Sinistralidade,distrito,Leiria,FG,177.0
+2024,2024,Sinistralidade,distrito,Lisboa,FG,313.0
+2024,2024,Sinistralidade,distrito,Portalegre,FG,62.0
+2024,2024,Sinistralidade,distrito,Porto,FG,218.0
+2024,2024,Sinistralidade,distrito,Santarém,FG,205.0
+2024,2024,Sinistralidade,distrito,Setúbal,FG,197.0
+2024,2024,Sinistralidade,distrito,Viana do Castelo,FG,70.0
+2024,2024,Sinistralidade,distrito,Vila Real,FG,56.0
+2024,2024,Sinistralidade,distrito,Viseu,FG,111.0
+2024,2024,Sinistralidade,distrito,Açores,FG,98.0
+2024,2024,Sinistralidade,distrito,Madeira,FG,73.0
+2024,2019,Sinistralidade,distrito,Aveiro,FL,3362.0
+2024,2019,Sinistralidade,distrito,Beja,FL,566.0
+2024,2019,Sinistralidade,distrito,Braga,FL,3988.0
+2024,2019,Sinistralidade,distrito,Bragança,FL,488.0
+2024,2019,Sinistralidade,distrito,Castelo Branco,FL,628.0
+2024,2019,Sinistralidade,distrito,Coimbra,FL,1952.0
+2024,2019,Sinistralidade,distrito,Évora,FL,545.0
+2024,2019,Sinistralidade,distrito,Faro,FL,2449.0
+2024,2019,Sinistralidade,distrito,Guarda,FL,509.0
+2024,2019,Sinistralidade,distrito,Leiria,FL,2132.0
+2024,2019,Sinistralidade,distrito,Lisboa,FL,9820.0
+2024,2019,Sinistralidade,distrito,Portalegre,FL,365.0
+2024,2019,Sinistralidade,distrito,Porto,FL,7738.0
+2024,2019,Sinistralidade,distrito,Santarém,FL,1953.0
+2024,2019,Sinistralidade,distrito,Setúbal,FL,3183.0
+2024,2019,Sinistralidade,distrito,Viana do Castelo,FL,1038.0
+2024,2019,Sinistralidade,distrito,Vila Real,FL,863.0
+2024,2019,Sinistralidade,distrito,Viseu,FL,1604.0
+2024,2019,Sinistralidade,distrito,Açores,FL,686.0
+2024,2019,Sinistralidade,distrito,Madeira,FL,1065.0
+2024,2024,Sinistralidade,distrito,Aveiro,FL,3385.0
+2024,2024,Sinistralidade,distrito,Beja,FL,578.0
+2024,2024,Sinistralidade,distrito,Braga,FL,4028.0
+2024,2024,Sinistralidade,distrito,Bragança,FL,469.0
+2024,2024,Sinistralidade,distrito,Castelo Branco,FL,616.0
+2024,2024,Sinistralidade,distrito,Coimbra,FL,1897.0
+2024,2024,Sinistralidade,distrito,Évora,FL,591.0
+2024,2024,Sinistralidade,distrito,Faro,FL,2606.0
+2024,2024,Sinistralidade,distrito,Guarda,FL,558.0
+2024,2024,Sinistralidade,distrito,Leiria,FL,2120.0
+2024,2024,Sinistralidade,distrito,Lisboa,FL,9035.0
+2024,2024,Sinistralidade,distrito,Portalegre,FL,364.0
+2024,2024,Sinistralidade,distrito,Porto,FL,7609.0
+2024,2024,Sinistralidade,distrito,Santarém,FL,1926.0
+2024,2024,Sinistralidade,distrito,Setúbal,FL,3272.0
+2024,2024,Sinistralidade,distrito,Viana do Castelo,FL,1143.0
+2024,2024,Sinistralidade,distrito,Vila Real,FL,795.0
+2024,2024,Sinistralidade,distrito,Viseu,FL,1680.0
+2024,2024,Sinistralidade,distrito,Açores,FL,776.0
+2024,2024,Sinistralidade,distrito,Madeira,FL,1159.0
+2024,2019,Vitimas,categoria_utente,Condutor,VM,403.0
+2024,2019,Vitimas,categoria_utente,Passageiro,VM,145.0
+2024,2019,Vitimas,categoria_utente,Peão,VM,140.0
+2024,2024,Vitimas,categoria_utente,Condutor,VM,431.0
+2024,2024,Vitimas,categoria_utente,Passageiro,VM,76.0
+2024,2024,Vitimas,categoria_utente,Peão,VM,111.0
+2024,2019,Vitimas,categoria_utente,Condutor,FG,1515.0
+2024,2019,Vitimas,categoria_utente,Passageiro,FG,418.0
+2024,2019,Vitimas,categoria_utente,Peão,FG,450.0
+2024,2024,Vitimas,categoria_utente,Condutor,FG,1775.0
+2024,2024,Vitimas,categoria_utente,Passageiro,FG,425.0
+2024,2024,Vitimas,categoria_utente,Peão,FG,426.0
+2024,2019,Vitimas,categoria_utente,Condutor,FL,28876.0
+2024,2019,Vitimas,categoria_utente,Passageiro,FL,10667.0
+2024,2019,Vitimas,categoria_utente,Peão,FL,5391.0
+2024,2024,Vitimas,categoria_utente,Condutor,FL,30263.0
+2024,2024,Vitimas,categoria_utente,Passageiro,FL,9497.0
+2024,2024,Vitimas,categoria_utente,Peão,FL,4847.0
+2024,2019,Vitimas,categoria_veiculo,Peão,VM,140.0
+2024,2019,Vitimas,categoria_veiculo,Ligeiro,VM,293.0
+2024,2019,Vitimas,categoria_veiculo,Pesado,VM,37.0
+2024,2019,Vitimas,categoria_veiculo,Ciclomotor,VM,36.0
+2024,2019,Vitimas,categoria_veiculo,Motociclo ≤ 125cc,VM,37.0
+2024,2019,Vitimas,categoria_veiculo,Motociclo > 125cc,VM,90.0
+2024,2019,Vitimas,categoria_veiculo,Velocípede,VM,27.0
+2024,2019,Vitimas,categoria_veiculo,Quadriciclo,VM,12.0
+2024,2019,Vitimas,categoria_veiculo,Triciclo,VM,0.0
+2024,2019,Vitimas,categoria_veiculo,Veículo agrícola,VM,15.0
+2024,2019,Vitimas,categoria_veiculo,Outros,VM,1.0
+2024,2024,Vitimas,categoria_veiculo,Peão,VM,111.0
+2024,2024,Vitimas,categoria_veiculo,Ligeiro,VM,262.0
+2024,2024,Vitimas,categoria_veiculo,Pesado,VM,3.0
+2024,2024,Vitimas,categoria_veiculo,Ciclomotor,VM,25.0
+2024,2024,Vitimas,categoria_veiculo,Motociclo ≤ 125cc,VM,41.0
+2024,2024,Vitimas,categoria_veiculo,Motociclo > 125cc,VM,124.0
+2024,2024,Vitimas,categoria_veiculo,Velocípede,VM,30.0
+2024,2024,Vitimas,categoria_veiculo,Quadriciclo,VM,8.0
+2024,2024,Vitimas,categoria_veiculo,Triciclo,VM,0.0
+2024,2024,Vitimas,categoria_veiculo,Veículo agrícola,VM,13.0
+2024,2024,Vitimas,categoria_veiculo,Outros,VM,1.0
+2024,2019,Vitimas,categoria_veiculo,Peão,FG,450.0
+2024,2019,Vitimas,categoria_veiculo,Ligeiro,FG,981.0
+2024,2019,Vitimas,categoria_veiculo,Pesado,FG,45.0
+2024,2019,Vitimas,categoria_veiculo,Ciclomotor,FG,158.0
+2024,2019,Vitimas,categoria_veiculo,Motociclo ≤ 125cc,FG,215.0
+2024,2019,Vitimas,categoria_veiculo,Motociclo > 125cc,FG,342.0
+2024,2019,Vitimas,categoria_veiculo,Velocípede,FG,121.0
+2024,2019,Vitimas,categoria_veiculo,Quadriciclo,FG,40.0
+2024,2019,Vitimas,categoria_veiculo,Triciclo,FG,1.0
+2024,2019,Vitimas,categoria_veiculo,Veículo agrícola,FG,25.0
+2024,2019,Vitimas,categoria_veiculo,Outros,FG,5.0
+2024,2024,Vitimas,categoria_veiculo,Peão,FG,426.0
+2024,2024,Vitimas,categoria_veiculo,Ligeiro,FG,985.0
+2024,2024,Vitimas,categoria_veiculo,Pesado,FG,27.0
+2024,2024,Vitimas,categoria_veiculo,Ciclomotor,FG,125.0
+2024,2024,Vitimas,categoria_veiculo,Motociclo ≤ 125cc,FG,334.0
+2024,2024,Vitimas,categoria_veiculo,Motociclo > 125cc,FG,494.0
+2024,2024,Vitimas,categoria_veiculo,Velocípede,FG,171.0
+2024,2024,Vitimas,categoria_veiculo,Quadriciclo,FG,27.0
+2024,2024,Vitimas,categoria_veiculo,Triciclo,FG,3.0
+2024,2024,Vitimas,categoria_veiculo,Veículo agrícola,FG,31.0
+2024,2024,Vitimas,categoria_veiculo,Outros,FG,3.0
+2024,2019,Vitimas,categoria_veiculo,Peão,FL,5391.0
+2024,2019,Vitimas,categoria_veiculo,Ligeiro,FL,26734.0
+2024,2019,Vitimas,categoria_veiculo,Pesado,FL,600.0
+2024,2019,Vitimas,categoria_veiculo,Ciclomotor,FL,2391.0
+2024,2019,Vitimas,categoria_veiculo,Motociclo ≤ 125cc,FL,4330.0
+2024,2019,Vitimas,categoria_veiculo,Motociclo > 125cc,FL,2790.0
+2024,2019,Vitimas,categoria_veiculo,Velocípede,FL,2172.0
+2024,2019,Vitimas,categoria_veiculo,Quadriciclo,FL,319.0
+2024,2019,Vitimas,categoria_veiculo,Triciclo,FL,45.0
+2024,2019,Vitimas,categoria_veiculo,Veículo agrícola,FL,105.0
+2024,2019,Vitimas,categoria_veiculo,Outros,FL,57.0
+2024,2024,Vitimas,categoria_veiculo,Peão,FL,4847.0
+2024,2024,Vitimas,categoria_veiculo,Ligeiro,FL,24243.0
+2024,2024,Vitimas,categoria_veiculo,Pesado,FL,567.0
+2024,2024,Vitimas,categoria_veiculo,Ciclomotor,FL,1596.0
+2024,2024,Vitimas,categoria_veiculo,Motociclo ≤ 125cc,FL,5709.0
+2024,2024,Vitimas,categoria_veiculo,Motociclo > 125cc,FL,3816.0
+2024,2024,Vitimas,categoria_veiculo,Velocípede,FL,3431.0
+2024,2024,Vitimas,categoria_veiculo,Quadriciclo,FL,221.0
+2024,2024,Vitimas,categoria_veiculo,Triciclo,FL,34.0
+2024,2024,Vitimas,categoria_veiculo,Veículo agrícola,FL,124.0
+2024,2024,Vitimas,categoria_veiculo,Outros,FL,19.0
+2024,2019,Vitimas,sexo,F,VM,182.0
+2024,2019,Vitimas,sexo,M,VM,505.0
+2024,2019,Vitimas,sexo,nd,VM,1.0
+2024,2024,Vitimas,sexo,F,VM,121.0
+2024,2024,Vitimas,sexo,M,VM,497.0
+2024,2024,Vitimas,sexo,nd,VM,0.0
+2024,2019,Vitimas,sexo,F,FG,604.0
+2024,2019,Vitimas,sexo,M,FG,1775.0
+2024,2019,Vitimas,sexo,nd,FG,4.0
+2024,2024,Vitimas,sexo,F,FG,691.0
+2024,2024,Vitimas,sexo,M,FG,1935.0
+2024,2024,Vitimas,sexo,nd,FG,0.0
+2024,2019,Vitimas,sexo,F,FL,19276.0
+2024,2019,Vitimas,sexo,M,FL,25642.0
+2024,2019,Vitimas,sexo,nd,FL,16.0
+2024,2024,Vitimas,sexo,F,FL,18079.0
+2024,2024,Vitimas,sexo,M,FL,26517.0
+2024,2024,Vitimas,sexo,nd,FL,11.0
+2024,2019,Vitimas,grupo_etario,0–14,VM,14.0
+2024,2019,Vitimas,grupo_etario,15–19,VM,24.0
+2024,2019,Vitimas,grupo_etario,20–24,VM,58.0
+2024,2019,Vitimas,grupo_etario,25–29,VM,46.0
+2024,2019,Vitimas,grupo_etario,30–34,VM,38.0
+2024,2019,Vitimas,grupo_etario,35–39,VM,47.0
+2024,2019,Vitimas,grupo_etario,40–44,VM,42.0
+2024,2019,Vitimas,grupo_etario,45–49,VM,54.0
+2024,2019,Vitimas,grupo_etario,50–54,VM,37.0
+2024,2019,Vitimas,grupo_etario,55–59,VM,35.0
+2024,2019,Vitimas,grupo_etario,60–64,VM,47.0
+2024,2019,Vitimas,grupo_etario,65–69,VM,60.0
+2024,2019,Vitimas,grupo_etario,70–74,VM,59.0
+2024,2019,Vitimas,grupo_etario,75–79,VM,51.0
+2024,2019,Vitimas,grupo_etario,80+,VM,74.0
+2024,2019,Vitimas,grupo_etario,nd,VM,2.0
+2024,2024,Vitimas,grupo_etario,0–14,VM,9.0
+2024,2024,Vitimas,grupo_etario,15–19,VM,30.0
+2024,2024,Vitimas,grupo_etario,20–24,VM,61.0
+2024,2024,Vitimas,grupo_etario,25–29,VM,50.0
+2024,2024,Vitimas,grupo_etario,30–34,VM,40.0
+2024,2024,Vitimas,grupo_etario,35–39,VM,34.0
+2024,2024,Vitimas,grupo_etario,40–44,VM,46.0
+2024,2024,Vitimas,grupo_etario,45–49,VM,51.0
+2024,2024,Vitimas,grupo_etario,50–54,VM,38.0
+2024,2024,Vitimas,grupo_etario,55–59,VM,40.0
+2024,2024,Vitimas,grupo_etario,60–64,VM,38.0
+2024,2024,Vitimas,grupo_etario,65–69,VM,46.0
+2024,2024,Vitimas,grupo_etario,70–74,VM,48.0
+2024,2024,Vitimas,grupo_etario,75–79,VM,26.0
+2024,2024,Vitimas,grupo_etario,80+,VM,61.0
+2024,2024,Vitimas,grupo_etario,nd,VM,0.0
+2024,2019,Vitimas,grupo_etario,0–14,FG,91.0
+2024,2019,Vitimas,grupo_etario,15–19,FG,133.0
+2024,2019,Vitimas,grupo_etario,20–24,FG,219.0
+2024,2019,Vitimas,grupo_etario,25–29,FG,218.0
+2024,2019,Vitimas,grupo_etario,30–34,FG,192.0
+2024,2019,Vitimas,grupo_etario,35–39,FG,199.0
+2024,2019,Vitimas,grupo_etario,40–44,FG,219.0
+2024,2019,Vitimas,grupo_etario,45–49,FG,161.0
+2024,2019,Vitimas,grupo_etario,50–54,FG,163.0
+2024,2019,Vitimas,grupo_etario,55–59,FG,151.0
+2024,2019,Vitimas,grupo_etario,60–64,FG,145.0
+2024,2019,Vitimas,grupo_etario,65–69,FG,147.0
+2024,2019,Vitimas,grupo_etario,70–74,FG,122.0
+2024,2019,Vitimas,grupo_etario,75–79,FG,93.0
+2024,2019,Vitimas,grupo_etario,80+,FG,124.0
+2024,2019,Vitimas,grupo_etario,nd,FG,6.0
+2024,2024,Vitimas,grupo_etario,0–14,FG,82.0
+2024,2024,Vitimas,grupo_etario,15–19,FG,185.0
+2024,2024,Vitimas,grupo_etario,20–24,FG,275.0
+2024,2024,Vitimas,grupo_etario,25–29,FG,245.0
+2024,2024,Vitimas,grupo_etario,30–34,FG,236.0
+2024,2024,Vitimas,grupo_etario,35–39,FG,200.0
+2024,2024,Vitimas,grupo_etario,40–44,FG,189.0
+2024,2024,Vitimas,grupo_etario,45–49,FG,213.0
+2024,2024,Vitimas,grupo_etario,50–54,FG,214.0
+2024,2024,Vitimas,grupo_etario,55–59,FG,158.0
+2024,2024,Vitimas,grupo_etario,60–64,FG,168.0
+2024,2024,Vitimas,grupo_etario,65–69,FG,125.0
+2024,2024,Vitimas,grupo_etario,70–74,FG,137.0
+2024,2024,Vitimas,grupo_etario,75–79,FG,86.0
+2024,2024,Vitimas,grupo_etario,80+,FG,113.0
+2024,2024,Vitimas,grupo_etario,nd,FG,0.0
+2024,2019,Vitimas,grupo_etario,0–14,FL,2435.0
+2024,2019,Vitimas,grupo_etario,15–19,FL,3336.0
+2024,2019,Vitimas,grupo_etario,20–24,FL,5039.0
+2024,2019,Vitimas,grupo_etario,25–29,FL,4156.0
+2024,2019,Vitimas,grupo_etario,30–34,FL,3616.0
+2024,2019,Vitimas,grupo_etario,35–39,FL,3389.0
+2024,2019,Vitimas,grupo_etario,40–44,FL,3718.0
+2024,2019,Vitimas,grupo_etario,45–49,FL,3479.0
+2024,2019,Vitimas,grupo_etario,50–54,FL,3148.0
+2024,2019,Vitimas,grupo_etario,55–59,FL,3049.0
+2024,2019,Vitimas,grupo_etario,60–64,FL,2506.0
+2024,2019,Vitimas,grupo_etario,65–69,FL,1999.0
+2024,2019,Vitimas,grupo_etario,70–74,FL,1816.0
+2024,2019,Vitimas,grupo_etario,75–79,FL,1467.0
+2024,2019,Vitimas,grupo_etario,80+,FL,1740.0
+2024,2019,Vitimas,grupo_etario,nd,FL,41.0
+2024,2024,Vitimas,grupo_etario,0–14,FL,2135.0
+2024,2024,Vitimas,grupo_etario,15–19,FL,3511.0
+2024,2024,Vitimas,grupo_etario,20–24,FL,4993.0
+2024,2024,Vitimas,grupo_etario,25–29,FL,4603.0
+2024,2024,Vitimas,grupo_etario,30–34,FL,3795.0
+2024,2024,Vitimas,grupo_etario,35–39,FL,3200.0
+2024,2024,Vitimas,grupo_etario,40–44,FL,3274.0
+2024,2024,Vitimas,grupo_etario,45–49,FL,3372.0
+2024,2024,Vitimas,grupo_etario,50–54,FL,3152.0
+2024,2024,Vitimas,grupo_etario,55–59,FL,2865.0
+2024,2024,Vitimas,grupo_etario,60–64,FL,2640.0
+2024,2024,Vitimas,grupo_etario,65–69,FL,2119.0
+2024,2024,Vitimas,grupo_etario,70–74,FL,1720.0
+2024,2024,Vitimas,grupo_etario,75–79,FL,1486.0
+2024,2024,Vitimas,grupo_etario,80+,FL,1738.0
+2024,2024,Vitimas,grupo_etario,nd,FL,4.0

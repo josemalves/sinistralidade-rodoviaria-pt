@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.python-version
+*.egg-info/
+build/
+dist/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Dados brutos (descarregados pelo script)
+data/raw/*.xlsx
+data/raw/*.pdf
+data/raw/*.zip
+
+# Cache de APIs e geodados (regerável)
+data/raw/ine_cache/
+data/raw/ipma_cache/
+data/raw/geo_cache/
+
+# Outputs intermédios pesados
+data/processed/*.parquet
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Typst
+*.pdf.bak
